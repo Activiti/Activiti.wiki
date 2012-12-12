@@ -1,3 +1,3 @@
 Welcome to the Activiti wiki!
 
-[ Activiti roadmap](Activiti-roadmap)
+[ Activiti roadmap](wiki/Activiti-roadmap)
