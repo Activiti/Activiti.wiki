@@ -6,8 +6,7 @@ Activiti
 - Reporting (BIRT --> 1 of 2 reports in Explorer) (5.12) (1 week) (Frederik)
 
 - Implement Activiti upgrade script (5.12) --> 1 week of work (Joram)
-- Pools and lanes and message flows (5.12) --> message flow and correlation definition on collaboration level. 
-Message flow has a relationship to the correlation definition. In addition the message flow has an input definition to define the message payload. (2 weeks of work) (Joram)
+- Pools and lanes and message flows (5.12) --> message flow and correlation definition on collaboration level. Message flow has a relationship to the correlation definition. In addition the message flow has an input definition to define the message payload. (2 weeks of work) (Joram)
 
 - Camel messaging (5.12) --> Implement a CamelBehavior class in which you can inject a routebuilder in the camel context, and implement Cache on engine level for routebuilders. Check if routebuilder already is injected. (1 week of work) (Tijs)
 - BPMN parser + (fluent api) + BPMN DI generatie (1 week of work) (Tijs)
