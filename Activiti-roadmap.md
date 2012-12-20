@@ -16,7 +16,7 @@ Message flow has a relationship to the correlation definition. In addition the m
 -------------------------------------------------------------------------------------
 
 - edge cases for database queries on data in cache (5.12) (2 days) (Joram)
-- deployment cache --> fix deployer cache relationship, limit for number of definitions in cache, create interface on deployment cache (5.12 lower priority)
+- [DONE] deployment cache --> fix deployer cache relationship, limit for number of definitions in cache, create interface on deployment cache (5.12 lower priority)
 - Cleanup code (e.g. event mechanism in Explorer) (5.12) (2 days)
 
 - history asynchronous (5.13)
