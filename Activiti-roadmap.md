@@ -1,6 +1,6 @@
 Activiti
 
-- Switch to SLF4j (5.12) - 1 day of work (Frederik)
+- [DONE] Switch to SLF4j (5.12) - 1 day of work (Frederik)
 - JIRA cleanup (5.12) - 2 days of work (Frederik)
 - jdk 7 test suite on QA + fix unit tests that fail now and then (5.12) (2 days of work) (Frederik)
 - Reporting (BIRT --> 1 of 2 reports in Explorer) (5.12) (1 week) (Frederik)
