@@ -1,6 +1,7 @@
 ## 5.13
 
 - REST API: bring up to level of Java API (Frederik)
+- Javascript client for REST API
 - Improve Camel integration. Support for patterns that simplify certain constructs (eg parallel join) (Tijs)
 - Reporting basics (Frederik)
 - Modeler/Designer -> use CMIS storage (Tijs/Joram)
