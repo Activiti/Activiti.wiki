@@ -6,6 +6,8 @@
 - Reporting basics (Frederik)
 - Modeler/Designer -> use CMIS storage (Tijs/Joram)
 
+- Activiti.org website update
+
 ## Later
 
 - Pools and lanes and message flows (5.12) --> message flow and correlation definition on collaboration level. Message flow has a relationship to the correlation definition. In addition the message flow has an input definition to define the message payload. (2 weeks of work) (Joram)
