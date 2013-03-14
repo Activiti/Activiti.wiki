@@ -21,6 +21,7 @@
 * [Screencast: Suspending a Process With Activiti 5.11](http://www.jorambarrez.be/blog/2012/12/11/screencast-suspending-a-process-with-activiti-5-11/?utm_source=rss&utm_medium=rss&utm_campaign=screencast-suspending-a-process-with-activiti-5-11), by Joram Barrez
 * [Implement real parallel execution in Activiti](http://bpmn20inaction.blogspot.be/2012/12/implement-parallel-execution-in-activiti.html), by Tijs Rademakers
 * [Activiti thanks Tom Baeyens](http://bpmn20inaction.blogspot.be/2012/11/activiti-thanks-tom-baeyens.html), by Tijs Rademakers
+* [Business Process Evolution and Versioning](http://www.pleus.net/blog/?p=1923), by Wolfgang Pleus
 * [Using Activiti with Xform](http://saeidmirzaeitech.wordpress.com/2012/10/31/using-activiti-with-xform/), by Saeid Mirzaei
 * [Calling an Activiti service from within a BPMN service task](http://www.jorambarrez.be/blog/2012/10/25/call-a-service-in-a-service-tas/?utm_source=rss&utm_medium=rss&utm_campaign=call-a-service-in-a-service-tas), by Joram Barrez
 * [Why “BPM” belongs into the toolbox of every Java developer](http://www.bpm-guide.de/2012/10/03/why-bpm-belongs-in-every-java-developers-toolbox/), by Bernd Rucker
@@ -37,7 +38,9 @@
 * [Activiti 5.9 introduces BPMN Compensation and Transactions](http://www.bpm-guide.de/2012/03/02/activiti-5-9-introduces-bpmn-compensation-and-transactions/), by Daniel Meyer
 * [Activiti BPMN on JBoss AS 7](http://www.mastertheboss.com/activiti-bpmn/activiti-bpmn-on-jboss-as-7), by mastertheboss.com
 * [Activiti 5.9 introduces more BPMN 2.0 support](http://www.bpm-guide.de/2012/03/01/activiti-5-9-introduces-more-bpmn-2-0-support/), by Daniel Meyer
+* [Extending the Task Service in Activiti Engine](http://developer4life.blogspot.be/2012/02/extending-task-service-in-activiti.html), by Nadav Azaria
 * [Alfresco: Advanced workflow with Activiti](http://ecmarchitect.com/archives/2012/02/20/1552), by Jeff Potts
+* [Activiti Authentication And Identity Management Tutorial](http://developer4life.blogspot.be/2012/02/activiti-authentication-and-identity.html), by Nadav Azaria
 * [Alfresco – Activiti Workflow Thoughts](http://blog.tsgrp.com/2012/01/05/alfresco-activiti-workflow-thoughts/), on http://blog.tsgrp.com/
 
 **2011**
@@ -46,11 +49,14 @@
 * [Process engine configuration options with Activiti CDI](http://www.bpm-guide.de/2011/09/20/activiti-process-engine-configuration-options-with-activiti-cdi/), by Daniel Meyer
 * [Build your own activiti task explorer with CDI and JSF 2](http://www.bpm-guide.de/2011/09/17/build-your-own-activiti-task-explorer-with-cdi-and-jsf-2/), by Daniel Meyer
 * [Screencast: New Activiti Explorer](http://www.jorambarrez.be/blog/2011/08/29/screencast-new-activiti-explorer/), by Joram Barrez
+* [Combining Activiti and Camel?](http://www.pleus.net/blog/?p=1028), by Wolfgang Pleus
+* [Polyglot Workflows with Activiti and Silverlight](http://www.pleus.net/blog/?p=991), by Wolfgang Pleus
 * [Supersize Activiti with Mule ESB and Apache Camel](http://bpmn20inaction.blogspot.be/2011/05/supersize-activiti-with-mule-esb-and.html), by Tijs Rademakers
 * [Calling salesforce using Activiti and Mule](http://www.webspeclanguage.org/esteban/2011/05/did-your-business-people-fall-in-love-with-salesforce-if-so-integrate-with-it-from-activiti/), by Esteban Robles
 * [Tweet from your Activiti process using Mule](http://www.webspeclanguage.org/esteban/2011/05/want-to-tweet-from-your-activiti-process/), by Esteban Robles
 * [Activiti + Vaadin = a killer combination!](http://www.jorambarrez.be/blog/2011/04/14/activiti-vaadin-a-killer-combination/), by Joram Barrez
 * [jBPM vs Activiti: which to choose](http://www.mastertheboss.com/activiti-bpmn/jbpm-vs-activiti-which-to-choose), by mastertheboss.com
+* [Executable BPMN for Business Analysts?](http://www.pleus.net/blog/?p=790), by Wolfgang Pleus
 * [Activiti + Mule ESB – Part 2](http://blogs.mulesoft.org/activiti-mule-esb-part-2/), by Esteban Robles
 * [Activiti + Mule ESB – Part 1](http://blogs.mulesoft.org/activiti-mule-esb-part-1/), by Esteban Robles
 * [Activiti processes and executions explained](http://nurkiewicz.blogspot.be/2011/01/activiti-processes-and-executions.html), by Thomasz Nurkiewicz
