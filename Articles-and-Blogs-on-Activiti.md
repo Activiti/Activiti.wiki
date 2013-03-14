@@ -75,13 +75,3 @@
 * [Making the BPMN roundtrip real](http://www.bpm-guide.de/2010/05/27/making-the-bpmn-roundtrip-real/) by Bernd Ruecker
 * [Will Activiti meet the BPM challenge?](http://www.infoq.com/news/2010/05/ActivitiBPM) by Boris Lublinsky
 * [Standalone BPM is dead](http://processdevelopments.blogspot.be/2010/05/standalone-bpm-is-dead.html) by Tom Baeyens
-
-### Screencasts
-
-* (February 2011) Screencast: BPMN 2.0 import in the Activiti Designer by Joram Barrez
-
-* (January 2011)Introducing Activiti KickStart by Joram Barrez
-* (December 2010) BPMN 2.0 visual process diagram generation in Activiti by Joram Barrez
-* (December 2010) Webinar for Activiti, by Camunda (English version, German version)
-* (November 2010) Activiti demo by Camunda at W-Jax
-* (October 2010) Yuri Horbach's demonstration of his Activiti Explorer on iPhone
