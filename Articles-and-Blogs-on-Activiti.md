@@ -6,8 +6,9 @@
 * [Dynamic Process Creation and Deployment in 100 Lines of Code](http://stacktrace.be/blog/2013/03/dynamic-process-creation-and-deployment-in-100-lines/), by Frederik Heremans
 * [Try Activiti Explorer 5.12 now on CloudBees for free!](http://www.jorambarrez.be/blog/2013/03/08/try-activiti-5-12-now-on-cloudbee/?utm_source=rss&utm_medium=rss&utm_campaign=try-activiti-5-12-now-on-cloudbee), by Joram Barrez
 * [Uploading a funny XML can bring down your server](http://www.jorambarrez.be/blog/2013/02/19/uploading-a-funny-xml-can-bring-down-your-server/?utm_source=rss&utm_medium=rss&utm_campaign=uploading-a-funny-xml-can-bring-down-your-server), by Joram Barrez
-* [Activiti runs on a Raspberry Pi Model B with 9MB heap](Activiti runs on a Raspberry Pi Model B with 9MB heap), by Joram Barrez
+* [Activiti runs on a Raspberry Pi Model B with 9MB heap](http://www.jorambarrez.be/blog/2013/02/15/activiti-runs-on-a-raspberry-pi-model-b-with-9mb-heap/), by Joram Barrez
 * [Process diagrams community contribution](http://bpmn20inaction.blogspot.be/2013/02/process-diagrams-community-contribution.html), by Tijs Rademakers
+* [Activiti and Hibernate/tynamo integration](http://saeidmirzaeitech.wordpress.com/2013/02/04/activiti-and-hibernatetynamo-integration/), by Saeid Mirzaei
 * [What?!? Activiti needs how much memory?](http://www.jorambarrez.be/blog/2013/02/04/activiti-memory-usage/?utm_source=rss&utm_medium=rss&utm_campaign=activiti-memory-usage), by Joram Barrez
 * [Activiti in Action updates (part 1)](http://bpmn20inaction.blogspot.be/2013/02/activiti-in-action-updates-part-1.html), by Tijs Rademakers
 * [Using a distributed cache as process definition cache in Activiti 5.12](http://www.jorambarrez.be/blog/2013/01/03/distributed-cache-activiti/?utm_source=rss&utm_medium=rss&utm_campaign=distributed-cache-activiti), by Joram Barrez
@@ -19,6 +20,7 @@
 * [Screencast: Suspending a Process With Activiti 5.11](http://www.jorambarrez.be/blog/2012/12/11/screencast-suspending-a-process-with-activiti-5-11/?utm_source=rss&utm_medium=rss&utm_campaign=screencast-suspending-a-process-with-activiti-5-11), by Joram Barrez
 * [Implement real parallel execution in Activiti](http://bpmn20inaction.blogspot.be/2012/12/implement-parallel-execution-in-activiti.html), by Tijs Rademakers
 * [Activiti thanks Tom Baeyens](http://bpmn20inaction.blogspot.be/2012/11/activiti-thanks-tom-baeyens.html), by Tijs Rademakers
+* [Using Activiti with Xform](http://saeidmirzaeitech.wordpress.com/2012/10/31/using-activiti-with-xform/), by Saeid Mirzaei
 * [Calling an Activiti service from within a BPMN service task](http://www.jorambarrez.be/blog/2012/10/25/call-a-service-in-a-service-tas/?utm_source=rss&utm_medium=rss&utm_campaign=call-a-service-in-a-service-tas), by Joram Barrez
 * [Why “BPM” belongs into the toolbox of every Java developer](http://www.bpm-guide.de/2012/10/03/why-bpm-belongs-in-every-java-developers-toolbox/), by Bernd Rucker
 * [How to write a unit test when creating an Activiti Jira issue](http://www.jorambarrez.be/blog/2012/09/24/how-to-write-a-unit-test/?utm_source=rss&utm_medium=rss&utm_campaign=how-to-write-a-unit-test), by Joram Barrez
