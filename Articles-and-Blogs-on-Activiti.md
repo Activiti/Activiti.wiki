@@ -5,6 +5,7 @@
 * [Dynamic Process Creation and Deployment in 100 Lines of Code](http://stacktrace.be/blog/2013/03/dynamic-process-creation-and-deployment-in-100-lines/), by Frederik Heremans
 * [Process diagrams community contribution](http://bpmn20inaction.blogspot.be/2013/02/process-diagrams-community-contribution.html), by Tijs Rademakers
 * [Activiti in Action updates (part 1)](http://bpmn20inaction.blogspot.be/2013/02/activiti-in-action-updates-part-1.html), by Tijs Rademakers
+
 **2012**
 
 * [Migrating from jBPM to Activiti](http://www.bpm-guide.de/2012/12/14/migrating-from-jbpm-to-activiti/), by Falko Menge
