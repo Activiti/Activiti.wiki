@@ -2,6 +2,7 @@
 
 **2013**
 
+* [Processes, Feedback and Management](http://www.bpmleader.com/2013/03/14/processes-feedback-and-management/), by Evan Morrison
 * [Creating a new form property in Activiti](http://www.jorambarrez.be/blog/2013/03/13/creating-a-new-form-property-in-activiti/?utm_source=rss&utm_medium=rss&utm_campaign=creating-a-new-form-property-in-activiti), by Joram Barrez
 * [Dynamic Process Creation and Deployment in 100 Lines of Code](http://stacktrace.be/blog/2013/03/dynamic-process-creation-and-deployment-in-100-lines/), by Frederik Heremans
 * [Try Activiti Explorer 5.12 now on CloudBees for free!](http://www.jorambarrez.be/blog/2013/03/08/try-activiti-5-12-now-on-cloudbee/?utm_source=rss&utm_medium=rss&utm_campaign=try-activiti-5-12-now-on-cloudbee), by Joram Barrez
@@ -23,17 +24,21 @@
 * [Using Activiti with Xform](http://saeidmirzaeitech.wordpress.com/2012/10/31/using-activiti-with-xform/), by Saeid Mirzaei
 * [Calling an Activiti service from within a BPMN service task](http://www.jorambarrez.be/blog/2012/10/25/call-a-service-in-a-service-tas/?utm_source=rss&utm_medium=rss&utm_campaign=call-a-service-in-a-service-tas), by Joram Barrez
 * [Why “BPM” belongs into the toolbox of every Java developer](http://www.bpm-guide.de/2012/10/03/why-bpm-belongs-in-every-java-developers-toolbox/), by Bernd Rucker
+* [JUnit testing Spring Security, Spring MVC and Activiti BPM](http://krishnasblog.com/2012/10/01/junit-testing-spring-security-spring-mvc-activiti-bpm/), by Krishna
 * [How to write a unit test when creating an Activiti Jira issue](http://www.jorambarrez.be/blog/2012/09/24/how-to-write-a-unit-test/?utm_source=rss&utm_medium=rss&utm_campaign=how-to-write-a-unit-test), by Joram Barrez
 * [Activiti Modeler: Getting started part 1](http://bpmn20inaction.blogspot.be/2012/09/activiti-modeler-getting-started-part-1.html), by Tijs Rademakers
 * [Activiti performance showdown update](http://www.jorambarrez.be/blog/2012/08/03/activiti-performance-showdown-update/?utm_source=rss&utm_medium=rss&utm_campaign=activiti-performance-showdown-update), by Joram Barrez
 * [The Activiti Performance Showdown](http://www.jorambarrez.be/blog/2012/06/28/the-activiti-performance-showdown/?utm_source=rss&utm_medium=rss&utm_campaign=the-activiti-performance-showdown), by Joram Barrez
 * [Where is the “retry” in BPMN 2.0?](http://www.bpm-guide.de/2012/06/15/where-is-the-retry-in-bpmn-2-0/), by Daniel Meyer
+* [Process Automation Example - Part 2: Workflows via Activiti](http://zezutom.blogspot.be/2012/05/process-automation-example-part-2.html), by Tom Zezula
 * [Activiti on Mysql : remember to enable innoDB!](http://www.jorambarrez.be/blog/2012/05/01/activiti-on-mysql-remember-to-enable-innodb/?utm_source=rss&utm_medium=rss&utm_campaign=activiti-on-mysql-remember-to-enable-innodb), by Joram Barrez
+* [Jumpstart Activiti BPM, Spring MVC and Maven](http://krishnasblog.com/2012/05/07/4/), by Krishna
 * [Page-Flow vs. Process-Flow – how a UI Mediator might help](http://www.bpm-guide.de/2012/04/04/pageflow-vs-process-flow-and-ui-mediator-pattern/), by Bernd Rucker
 * [Activiti 5.9 introduces BPMN Compensation and Transactions](http://www.bpm-guide.de/2012/03/02/activiti-5-9-introduces-bpmn-compensation-and-transactions/), by Daniel Meyer
 * [Activiti BPMN on JBoss AS 7](http://www.mastertheboss.com/activiti-bpmn/activiti-bpmn-on-jboss-as-7), by mastertheboss.com
 * [Activiti 5.9 introduces more BPMN 2.0 support](http://www.bpm-guide.de/2012/03/01/activiti-5-9-introduces-more-bpmn-2-0-support/), by Daniel Meyer
 * [Alfresco: Advanced workflow with Activiti](http://ecmarchitect.com/archives/2012/02/20/1552), by Jeff Potts
+* [Alfresco – Activiti Workflow Thoughts](http://blog.tsgrp.com/2012/01/05/alfresco-activiti-workflow-thoughts/), on http://blog.tsgrp.com/
 
 **2011**
 
