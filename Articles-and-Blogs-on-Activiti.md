@@ -3,11 +3,15 @@
 **2013**
 
 * [Dynamic Process Creation and Deployment in 100 Lines of Code](http://stacktrace.be/blog/2013/03/dynamic-process-creation-and-deployment-in-100-lines/), by Frederik Heremans
-
+* [Process diagrams community contribution](http://bpmn20inaction.blogspot.be/2013/02/process-diagrams-community-contribution.html), by Tijs Rademakers
+* [Activiti in Action updates (part 1)](http://bpmn20inaction.blogspot.be/2013/02/activiti-in-action-updates-part-1.html), by Tijs Rademakers
 **2012**
 
 * [Migrating from jBPM to Activiti](http://www.bpm-guide.de/2012/12/14/migrating-from-jbpm-to-activiti/), by Falko Menge
+* [Implement real parallel execution in Activiti](http://bpmn20inaction.blogspot.be/2012/12/implement-parallel-execution-in-activiti.html), by Tijs Rademakers
+* [Activiti thanks Tom Baeyens](http://bpmn20inaction.blogspot.be/2012/11/activiti-thanks-tom-baeyens.html), by Tijs Rademakers
 * [Why “BPM” belongs into the toolbox of every Java developer](http://www.bpm-guide.de/2012/10/03/why-bpm-belongs-in-every-java-developers-toolbox/), by Bernd Rucker
+* [Activiti Modeler: Getting started part 1](http://bpmn20inaction.blogspot.be/2012/09/activiti-modeler-getting-started-part-1.html), by Tijs Rademakers
 * [Where is the “retry” in BPMN 2.0?](http://www.bpm-guide.de/2012/06/15/where-is-the-retry-in-bpmn-2-0/), by Daniel Meyer
 * [Page-Flow vs. Process-Flow – how a UI Mediator might help](http://www.bpm-guide.de/2012/04/04/pageflow-vs-process-flow-and-ui-mediator-pattern/), by Bernd Rucker
 * [Activiti 5.9 introduces BPMN Compensation and Transactions](http://www.bpm-guide.de/2012/03/02/activiti-5-9-introduces-bpmn-compensation-and-transactions/), by Daniel Meyer
