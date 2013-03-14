@@ -6,12 +6,14 @@
 * [Creating a new form property in Activiti](http://www.jorambarrez.be/blog/2013/03/13/creating-a-new-form-property-in-activiti/?utm_source=rss&utm_medium=rss&utm_campaign=creating-a-new-form-property-in-activiti), by Joram Barrez
 * [Dynamic Process Creation and Deployment in 100 Lines of Code](http://stacktrace.be/blog/2013/03/dynamic-process-creation-and-deployment-in-100-lines/), by Frederik Heremans
 * [Try Activiti Explorer 5.12 now on CloudBees for free!](http://www.jorambarrez.be/blog/2013/03/08/try-activiti-5-12-now-on-cloudbee/?utm_source=rss&utm_medium=rss&utm_campaign=try-activiti-5-12-now-on-cloudbee), by Joram Barrez
+* [Small data: workflow, long transactions and DB2](http://blog.xebia.com/2013/03/06/small-data-workflow-long-transactions-and-db2/), by Gerbrand van Dieijen
 * [Uploading a funny XML can bring down your server](http://www.jorambarrez.be/blog/2013/02/19/uploading-a-funny-xml-can-bring-down-your-server/?utm_source=rss&utm_medium=rss&utm_campaign=uploading-a-funny-xml-can-bring-down-your-server), by Joram Barrez
 * [Activiti runs on a Raspberry Pi Model B with 9MB heap](http://www.jorambarrez.be/blog/2013/02/15/activiti-runs-on-a-raspberry-pi-model-b-with-9mb-heap/), by Joram Barrez
 * [Process diagrams community contribution](http://bpmn20inaction.blogspot.be/2013/02/process-diagrams-community-contribution.html), by Tijs Rademakers
 * [Activiti and Hibernate/tynamo integration](http://saeidmirzaeitech.wordpress.com/2013/02/04/activiti-and-hibernatetynamo-integration/), by Saeid Mirzaei
 * [What?!? Activiti needs how much memory?](http://www.jorambarrez.be/blog/2013/02/04/activiti-memory-usage/?utm_source=rss&utm_medium=rss&utm_campaign=activiti-memory-usage), by Joram Barrez
 * [Activiti in Action updates (part 1)](http://bpmn20inaction.blogspot.be/2013/02/activiti-in-action-updates-part-1.html), by Tijs Rademakers
+* [Automating Business Processes](http://www.fnord.be/blog/automatingbusinessprocesses), by Evan Morrison
 * [Using a distributed cache as process definition cache in Activiti 5.12](http://www.jorambarrez.be/blog/2013/01/03/distributed-cache-activiti/?utm_source=rss&utm_medium=rss&utm_campaign=distributed-cache-activiti), by Joram Barrez
 
 **2012**
@@ -28,6 +30,7 @@
 * [JUnit testing Spring Security, Spring MVC and Activiti BPM](http://krishnasblog.com/2012/10/01/junit-testing-spring-security-spring-mvc-activiti-bpm/), by Krishna
 * [How to write a unit test when creating an Activiti Jira issue](http://www.jorambarrez.be/blog/2012/09/24/how-to-write-a-unit-test/?utm_source=rss&utm_medium=rss&utm_campaign=how-to-write-a-unit-test), by Joram Barrez
 * [Activiti Modeler: Getting started part 1](http://bpmn20inaction.blogspot.be/2012/09/activiti-modeler-getting-started-part-1.html), by Tijs Rademakers
+* [Collection form type in Activiti](http://www.vige.it/blog/collectionformtypeinactiviti), by Luca Stancapiano
 * [Activiti performance showdown update](http://www.jorambarrez.be/blog/2012/08/03/activiti-performance-showdown-update/?utm_source=rss&utm_medium=rss&utm_campaign=activiti-performance-showdown-update), by Joram Barrez
 * [The Activiti Performance Showdown](http://www.jorambarrez.be/blog/2012/06/28/the-activiti-performance-showdown/?utm_source=rss&utm_medium=rss&utm_campaign=the-activiti-performance-showdown), by Joram Barrez
 * [Where is the “retry” in BPMN 2.0?](http://www.bpm-guide.de/2012/06/15/where-is-the-retry-in-bpmn-2-0/), by Daniel Meyer
@@ -50,11 +53,13 @@
 * [Build your own activiti task explorer with CDI and JSF 2](http://www.bpm-guide.de/2011/09/17/build-your-own-activiti-task-explorer-with-cdi-and-jsf-2/), by Daniel Meyer
 * [Screencast: New Activiti Explorer](http://www.jorambarrez.be/blog/2011/08/29/screencast-new-activiti-explorer/), by Joram Barrez
 * [Combining Activiti and Camel?](http://www.pleus.net/blog/?p=1028), by Wolfgang Pleus
+* [Activiti BPM first steps](http://blog.progs.be/141/activiti-bpm-first-steps), by Joachim Vd Auwera
 * [Polyglot Workflows with Activiti and Silverlight](http://www.pleus.net/blog/?p=991), by Wolfgang Pleus
 * [Supersize Activiti with Mule ESB and Apache Camel](http://bpmn20inaction.blogspot.be/2011/05/supersize-activiti-with-mule-esb-and.html), by Tijs Rademakers
 * [Calling salesforce using Activiti and Mule](http://www.webspeclanguage.org/esteban/2011/05/did-your-business-people-fall-in-love-with-salesforce-if-so-integrate-with-it-from-activiti/), by Esteban Robles
 * [Tweet from your Activiti process using Mule](http://www.webspeclanguage.org/esteban/2011/05/want-to-tweet-from-your-activiti-process/), by Esteban Robles
 * [Activiti + Vaadin = a killer combination!](http://www.jorambarrez.be/blog/2011/04/14/activiti-vaadin-a-killer-combination/), by Joram Barrez
+* [Building Vaadin Applications on top of Activiti](https://vaadin.com/wiki/-/wiki/Main/Building%20Vaadin%20Applications%20on%20top%20of%20Activiti), by Petter Holmstrom
 * [jBPM vs Activiti: which to choose](http://www.mastertheboss.com/activiti-bpmn/jbpm-vs-activiti-which-to-choose), by mastertheboss.com
 * [Executable BPMN for Business Analysts?](http://www.pleus.net/blog/?p=790), by Wolfgang Pleus
 * [Activiti + Mule ESB – Part 2](http://blogs.mulesoft.org/activiti-mule-esb-part-2/), by Esteban Robles
@@ -68,6 +73,7 @@
 * [Unveiling next steps of Alfresco's Activiti Future](http://processdevelopments.blogspot.be/2011/03/unveiling-next-steps-of-alfrescos.html), by Tom Baeyens
 * [Remember Seam and jBPM? try out CDI and Activiti!](http://www.bpm-guide.de/2011/02/10/remember-seam-and-jbpm-try-out-cdi-and-activiti/), by Daniel Meyer
 * [Screencast: process instance visualisation in Activiti 5.2](http://www.jorambarrez.be/blog/2011/02/01/screencast-proc-inst-visual/), by Joram Barrez
+* [Thoughts on jBPM, Spring Integration, Activiti and Spring Batch](http://rick-hightower.blogspot.be/2011/01/thoughts-on-jbpm-spring-integration.html), by Rick Hightower
 * [Getting started with Activiti ... in less than a minute!](http://www.jorambarrez.be/blog/2011/01/24/getting-started-with-activiti/) by Joram Barrez
 * [Activiti Tutorial](http://www.mastertheboss.com/activiti-bpmn/activiti-tutorial), by mastertheboss.com
 * [Introducing Activiti KickStart](http://www.jorambarrez.be/blog/2011/01/05/adhoc-workflow-with-activiti-kickstart/), by Joram Barrez
@@ -86,5 +92,6 @@
 * [A collaborative approach for real-world BPM](http://www.infoq.com/articles/collaborativeBPM)by Bernd Ruecker
 * [Keeping a BPM system in tune](http://processdevelopments.blogspot.be/2010/06/keeping-bpm-system-in-tune.html) by Tom Baeyens
 * [Making the BPMN roundtrip real](http://www.bpm-guide.de/2010/05/27/making-the-bpmn-roundtrip-real/) by Bernd Ruecker
+* [Open Source BPM with Alfresco’s Activiti](http://www.column2.com/2010/05/open-source-bpm-with-alfrescos-activiti/), by Sandy Kemsley
 * [Will Activiti meet the BPM challenge?](http://www.infoq.com/news/2010/05/ActivitiBPM) by Boris Lublinsky
 * [Standalone BPM is dead](http://processdevelopments.blogspot.be/2010/05/standalone-bpm-is-dead.html) by Tom Baeyens
