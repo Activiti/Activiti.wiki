@@ -1,6 +1,6 @@
-
 **2013**
 
+* [Porting Activiti Explorer to Liferay Portal](http://blog.tomeklipski.com/2013/03/porting-activiti-explorer-to-liferay.html), by Tomek Lipski
 * [Processes, Feedback and Management](http://www.bpmleader.com/2013/03/14/processes-feedback-and-management/), by Evan Morrison
 * [Creating a new form property in Activiti](http://www.jorambarrez.be/blog/2013/03/13/creating-a-new-form-property-in-activiti/?utm_source=rss&utm_medium=rss&utm_campaign=creating-a-new-form-property-in-activiti), by Joram Barrez
 * [Dynamic Process Creation and Deployment in 100 Lines of Code](http://stacktrace.be/blog/2013/03/dynamic-process-creation-and-deployment-in-100-lines/), by Frederik Heremans
