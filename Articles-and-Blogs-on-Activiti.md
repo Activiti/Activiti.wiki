@@ -1,5 +1,6 @@
 **2013**
 
+* [Reporting capabilities in Activiti 5.12](http://www.jorambarrez.be/blog/2013/03/22/reporting-capabilities-in-activiti-5-12/), by Joram Barrez
 * [Porting Activiti Explorer to Liferay Portal](http://blog.tomeklipski.com/2013/03/porting-activiti-explorer-to-liferay.html), by Tomek Lipski
 * [Processes, Feedback and Management](http://www.bpmleader.com/2013/03/14/processes-feedback-and-management/), by Evan Morrison
 * [Creating a new form property in Activiti](http://www.jorambarrez.be/blog/2013/03/13/creating-a-new-form-property-in-activiti/?utm_source=rss&utm_medium=rss&utm_campaign=creating-a-new-form-property-in-activiti), by Joram Barrez
