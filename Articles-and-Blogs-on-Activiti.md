@@ -1,5 +1,6 @@
 **2013**
 
+* [Testing Activiti BPM on WebLogic 12c] (http://biemond.blogspot.be/2013/03/testing-activiti-bpm-on-weblogic-12c.html), by Edwin Biemon
 * [Reporting capabilities in Activiti 5.12](http://www.jorambarrez.be/blog/2013/03/22/reporting-capabilities-in-activiti-5-12/), by Joram Barrez
 * [Porting Activiti Explorer to Liferay Portal](http://blog.tomeklipski.com/2013/03/porting-activiti-explorer-to-liferay.html), by Tomek Lipski
 * [Processes, Feedback and Management](http://www.bpmleader.com/2013/03/14/processes-feedback-and-management/), by Evan Morrison
