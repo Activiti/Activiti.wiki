@@ -19,7 +19,7 @@
 * [Using a distributed cache as process definition cache in Activiti 5.12](http://www.jorambarrez.be/blog/2013/01/03/distributed-cache-activiti/?utm_source=rss&utm_medium=rss&utm_campaign=distributed-cache-activiti), by Joram Barrez
 
 **2012**
-
+* [Slides for the Activiti Day 2012 in Berlin] (http://www.activiti.org/activiti-day.html).
 * [Tweaking the process definition cache in Activiti 5.12](http://www.jorambarrez.be/blog/2012/12/20/tweaking-process-definition-cache/?utm_source=rss&utm_medium=rss&utm_campaign=tweaking-process-definition-cache), by Joram Barrez
 * [Migrating from jBPM to Activiti](http://www.bpm-guide.de/2012/12/14/migrating-from-jbpm-to-activiti/), by Falko Menge
 * [Screencast: Suspending a Process With Activiti 5.11](http://www.jorambarrez.be/blog/2012/12/11/screencast-suspending-a-process-with-activiti-5-11/?utm_source=rss&utm_medium=rss&utm_campaign=screencast-suspending-a-process-with-activiti-5-11), by Joram Barrez
