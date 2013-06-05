@@ -1,5 +1,6 @@
 **2013**
 
+* [Using the Activiti-Engine as bundle in JBoss AS 7.2] (http://wrongtracks.blogspot.de/2013/06/using-activiti-engine-as-bundle-in.html), by Ronny Braunlich
 * [Activiti overall Exception Handling] (http://flaviodonze.blogspot.ch/2013/04/activiti-overall-exception-handlingin.html), by Flavio Donze
 * [Testing Activiti BPM on WebLogic 12c] (http://biemond.blogspot.be/2013/03/testing-activiti-bpm-on-weblogic-12c.html), by Edwin Biemon
 * [Reporting capabilities in Activiti 5.12](http://www.jorambarrez.be/blog/2013/03/22/reporting-capabilities-in-activiti-5-12/), by Joram Barrez
