@@ -1,6 +1,6 @@
 **2013**
-* [New REST API in Activiti 5.13](http://stacktrace.be/blog/2013/06/activiti-brand-new-rest-api-in-5-13/)
-* [Running Explorer 5.13 in JBoss EAP 5.1](http://forums.activiti.org/content/running-activiti-explorer-513-jboss51-eap)
+* [New REST API in Activiti 5.13](http://stacktrace.be/blog/2013/06/activiti-brand-new-rest-api-in-5-13/), By Frederik Heremans
+* [Running Explorer 5.13 in JBoss EAP 5.1](http://forums.activiti.org/content/running-activiti-explorer-513-jboss51-eap), By Joerg Eisenhardt
 * [Using the Activiti-Engine as bundle in JBoss AS 7.2] (http://wrongtracks.blogspot.de/2013/06/using-activiti-engine-as-bundle-in.html), by Ronny Braunlich
 * [Activiti overall Exception Handling] (http://flaviodonze.blogspot.ch/2013/04/activiti-overall-exception-handlingin.html), by Flavio Donze
 * [Testing Activiti BPM on WebLogic 12c] (http://biemond.blogspot.be/2013/03/testing-activiti-bpm-on-weblogic-12c.html), by Edwin Biemon
