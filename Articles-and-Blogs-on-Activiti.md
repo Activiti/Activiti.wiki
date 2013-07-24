@@ -1,5 +1,6 @@
 **2013**
 * [Advanced scripting in Activiti: Custom Configuration Injection](http://www.jorambarrez.be/blog/2013/07/23/advanced-activiti-scripting/), By Joram Barrez
+* [Change database from h2 to mysql in Activiti](http://blog.rehanpathan.com/change-database-from-h2-to-mysql-in-activiti/), By Rehan Pathan
 * [New REST API in Activiti 5.13](http://stacktrace.be/blog/2013/06/activiti-brand-new-rest-api-in-5-13/), By Frederik Heremans
 * [Running Explorer 5.13 in JBoss EAP 5.1](http://forums.activiti.org/content/running-activiti-explorer-513-jboss51-eap), By Joerg Eisenhardt
 * [Using the Activiti-Engine as bundle in JBoss AS 7.2] (http://wrongtracks.blogspot.de/2013/06/using-activiti-engine-as-bundle-in.html), by Ronny Braunlich
