@@ -1,4 +1,5 @@
 **2013**
+* [Getting started with Activiti](http://c20g.com/getting-started-with-activiti/), by Bill Markmann
 * [Business Process Modeling with Activiti and BPMN 2.0](http://www.hascode.com/2013/09/business-process-modeling-with-activiti-and-bpmn-2-0/), By Micha Kops
 * [Advanced scripting in Activiti: Custom Configuration Injection](http://www.jorambarrez.be/blog/2013/07/23/advanced-activiti-scripting/), By Joram Barrez
 * [Change database from h2 to mysql in Activiti](http://blog.rehanpathan.com/change-database-from-h2-to-mysql-in-activiti/), By Rehan Pathan
