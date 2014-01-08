@@ -1,7 +1,5 @@
-**2014**
-* [Step for Step your first journey with Activiti](http://www.codeproject.com/Tips/699392/Step-by-Step-your-First-journey-with-Activiti), By Andrea Flesca
-
 **2013**
+* [Step for Step your first journey with Activiti](http://www.codeproject.com/Tips/699392/Step-by-Step-your-First-journey-with-Activiti), By Andrea Flesca
 * [Getting started with Activiti](http://c20g.com/getting-started-with-activiti/), by Bill Markmann
 * [Business Process Modeling with Activiti and BPMN 2.0](http://www.hascode.com/2013/09/business-process-modeling-with-activiti-and-bpmn-2-0/), By Micha Kops
 * [Advanced scripting in Activiti: Custom Configuration Injection](http://www.jorambarrez.be/blog/2013/07/23/advanced-activiti-scripting/), By Joram Barrez
