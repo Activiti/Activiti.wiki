@@ -1,3 +1,7 @@
+**2014**
+
+*[Custom behavior and BPMN extension elements using Blueprint](http://wrongtracks.blogspot.be/2014/01/activiticamunda-bpm-custom-behavior-and.html), by Ronny Braunlich
+
 **2013**
 * [Step for Step your first journey with Activiti](http://www.codeproject.com/Tips/699392/Step-by-Step-your-First-journey-with-Activiti), By Andrea Flesca
 * [Getting started with Activiti](http://c20g.com/getting-started-with-activiti/), by Bill Markmann
