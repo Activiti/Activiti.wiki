@@ -1,7 +1,7 @@
 **2014**
 
-*[JPA integration using Hibernate](http://serverbabyblog.wordpress.com/2014/03/20/activiti-jpa-integration-using-hibernate/), by Peter Romanoff. 
-*[Custom behavior and BPMN extension elements using Blueprint](http://wrongtracks.blogspot.be/2014/01/activiticamunda-bpm-custom-behavior-and.html), by Ronny Braunlich
+* [JPA integration using Hibernate](http://serverbabyblog.wordpress.com/2014/03/20/activiti-jpa-integration-using-hibernate/), by Peter Romanoff
+* [Custom behavior and BPMN extension elements using Blueprint](http://wrongtracks.blogspot.be/2014/01/activiticamunda-bpm-custom-behavior-and.html), by Ronny Braunlich
 
 **2013**
 * [Step for Step your first journey with Activiti](http://www.codeproject.com/Tips/699392/Step-by-Step-your-First-journey-with-Activiti), By Andrea Flesca
