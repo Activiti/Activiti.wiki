@@ -1,6 +1,7 @@
 **2014**
 
 * [JPA integration using Hibernate](http://serverbabyblog.wordpress.com/2014/03/20/activiti-jpa-integration-using-hibernate/), by Peter Romanoff
+* [Introducing Process Assertions](http://toxos.org/post/#0003), by Tiese Barell
 * [Custom behavior and BPMN extension elements using Blueprint](http://wrongtracks.blogspot.be/2014/01/activiticamunda-bpm-custom-behavior-and.html), by Ronny Braunlich
 
 **2013**
