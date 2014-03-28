@@ -1,5 +1,6 @@
 **2014**
 
+* [Mule and Activiti: Happy Together](http://www.armedia.com/blog/2014/03/mule-and-activiti-happy-together/), by David Miller
 * [Business process visibility with ALEK](http://blog.lunatech.com/2014/03/26/activiti-logstash-elasticsearch-kibana), by Peter Hilton
 * [JPA integration using Hibernate](http://serverbabyblog.wordpress.com/2014/03/20/activiti-jpa-integration-using-hibernate/), by Peter Romanoff
 * [Introducing Process Assertions](http://toxos.org/post/#0003), by Tiese Barell
