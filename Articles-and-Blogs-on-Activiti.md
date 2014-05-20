@@ -1,5 +1,6 @@
 **2014**
 
+* [Exposing Activiti BPMN Engine events via websockets extending its REST application](http://blog.mwrobel.eu/activiti-bpmn-engine-events-via-websockets/), by Michael Wrobel
 * [Mule and Activiti: Happy Together](http://www.armedia.com/blog/2014/03/mule-and-activiti-happy-together/), by David Miller
 * [Business process visibility with ALEK](http://blog.lunatech.com/2014/03/26/activiti-logstash-elasticsearch-kibana), by Peter Hilton
 * [JPA integration using Hibernate](http://serverbabyblog.wordpress.com/2014/03/20/activiti-jpa-integration-using-hibernate/), by Peter Romanoff
