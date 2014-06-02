@@ -1,5 +1,6 @@
 **2014**
 
+* [How to extend Activiti REST](http://alfrescoblog.com/2014/05/24/how-to-extend-activiti-rest/), by alfrescoblog.com
 * [Exposing Activiti BPMN Engine events via websockets extending its REST application](http://blog.mwrobel.eu/activiti-bpmn-engine-events-via-websockets/), by Michael Wrobel
 * [Mule and Activiti: Happy Together](http://www.armedia.com/blog/2014/03/mule-and-activiti-happy-together/), by David Miller
 * [Business process visibility with ALEK](http://blog.lunatech.com/2014/03/26/activiti-logstash-elasticsearch-kibana), by Peter Hilton
