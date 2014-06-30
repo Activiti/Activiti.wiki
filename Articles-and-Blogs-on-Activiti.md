@@ -1,5 +1,6 @@
 **2014**
 
+* [Storing data in automated business processes](http://airquill.io/2014/06/29/Storing-data-in-processes.html), by Tiese Barrell
 * [How to extend Activiti REST](http://alfrescoblog.com/2014/05/24/how-to-extend-activiti-rest/), by alfrescoblog.com
 * [Merge Activiti Rest and Explorer] (https://github.com/raimana/activiti_merger), by Raimana
 * [Exposing Activiti BPMN Engine events via websockets extending its REST application](http://blog.mwrobel.eu/activiti-bpmn-engine-events-via-websockets/), by Michael Wrobel
