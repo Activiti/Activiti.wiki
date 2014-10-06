@@ -221,6 +221,14 @@ Two concurrent job executor nodes:
 	
 * Yay, back to original speed. Which proves the point above that we saw it getting back to its 'regular' throughput after processing the initial huge batches.
 	
+
+## Test 9
+
+In this test, only the new_macbook is used, both for database and for job executor.
+The database jdbc url is using localhost (no network). Job acquisition wait time set to 50 ms (normally 5 sec, but skews the results when it sleeps already once).
+
+Result:
+* 681 jobs / second
 	
 
 # Conclusion
