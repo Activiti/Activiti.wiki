@@ -1,3 +1,5 @@
+DEPRECATED: These are docs about an intermediate prototype, not the new AsyncExecutor impl!
+
 # Intro
 
 This article describes a first performance test done with the new job executor implementation (october 2014).
