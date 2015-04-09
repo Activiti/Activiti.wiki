@@ -1,6 +1,6 @@
-# Core engine implementation
+## Core engine implementation
 
-# Design goals
+## Design goals
 
 The main design goals while refactoring the architecture of the core engine are:
 
@@ -18,8 +18,11 @@ Activiti v5 has shortcomings inherently to the decentralised agenda. Some things
 
 Activiti v5 has shortcomings inherently to the commands and entity managers layering. This now is solved by baking in cache lookup in the entity management logic.
 
+## Backwards compatibility
 
-# Ideas (yet to discuss further and prototype)
+
+
+## Ideas (yet to discuss further and prototype)
 
 ### Flownode behaviour
 
@@ -74,3 +77,4 @@ The form properties should be deprecated (but still usable, remember backwards c
 Currently, writing a unit test involves creating a process, putting it in the right place and running a certain path in the process. A very good addition would be to have a 'meta-notation' (maybe based on annotations) for describing an expected path (similar to bringing the process instance to a certain place in the process).This way, more complex processes can just be created in the modeler, dropped in a unit test and described what is expected.
 
 This leads to the next point: the chaos monkey. Who tries to find himself a way to the end of the process instance. Maybe the chaos monkey needs to be a unit test code generator, maybe not. 
+
