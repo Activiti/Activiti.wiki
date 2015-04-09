@@ -20,7 +20,11 @@ Activiti v5 has shortcomings inherently to the commands and entity managers laye
 
 ## Backwards compatibility
 
+A copy of the activiti v5 engine was made in a module activiti5-compatibility. When this jar is on the classpath, a check will be done and effectively a new ProcessEngine based on the same config will be created, handling all entry points (process start, task complete) for data that is tagged as v5 data. This 'tag' happens during the execution of the upgrade script.
 
+## TODO's
+
+* Bring the branch up to date with the current master. This will not be easy due to package changes. Maybe create a big patch file and then change the package names everywhere?
 
 ## Ideas (yet to discuss further and prototype)
 
