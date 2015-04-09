@@ -1,0 +1,76 @@
+# Core engine implementation
+
+# Design goals
+
+The main design goals while refactoring the architecture of the core engine are:
+
+* Backwards compatibility with Activiti 5. This is crucial and non-negotiable.
+* Removal of the AtomicOperations and ExecutionImpl. They were from a time long ago and make understanding, extending and enhancing the engine more difficult than it should be.
+* Use the BpmnModel as basis for execution vs internal model. Transformation always is more chance for errors, omissions or simply patterns that do not fit in the different model.
+* Clean separation of EntityManagers, allowing a more flexibile persistence strategy
+* Predictable structure of the the execution tree. In Activiti 5, a lot of optimizations went in for getting the execution tree as small as possible. The problem is that it is currently hard to understand the process instance state just looking at the tree. Secondly, a more predictable structure is important for dynamic process definitions/instances, adhoc tasks/subprocesses/... and upgradeability of process definitions.
+
+
+Activiti v5 has shortcomings inherently to the decentralised agenda. Some things that work better:
+* Tail recursion resolution: no more stackoverflow exceptions 
+* Inclusive gw can now be implemented perfectly (see unit tests)
+* Non-interruping behaviour is now better supported in exotic use cases
+
+Activiti v5 has shortcomings inherently to the commands and entity managers layering. This now is solved by baking in cache lookup in the entity management logic.
+
+
+# Ideas (yet to discuss further and prototype)
+
+### Flownode behaviour
+
+The flownode now has an untyped _behavior_ member, which is the ActivityBehaviour executed at runtime. This should be revised, as it's not clean that the model has execution logic in it. Runtime lookup of the ActivityBehaviour should be tested on performance impact. At the same time, it opens up a lot of cool things like runtime modification of behaviour in specific cases, monkey patching, etc.
+
+### Centralize event dispatching. 
+
+Now the event throwing is spread accross classes.
+
+### Async history. 
+
+By default relational db, but certainly look into Elastic Search and others.
+
+# Avoid delete queries
+
+Keep track of how many tasks, jobs, etc are created for a given process instance. Think about what this means for optimistic locking.
+
+### Start times
+
+Many entities (eg process instance) don't have timing information. They are stored on the historical counterparts. However, not everyone uses history. We should look into what data we can duplicate from history that would make sense on the runtime entities.
+
+### Agenda debug
+
+Have a way to enable 'debug' mode that displays agenda operations, timings, and sql queries. Ideally a report on how much % of time is spent in logic vs % in db.
+
+### Fetch more data 
+
+(eg execution tree) with timestamp based caching to avoid new queries. Or use process engine UUID/names to check who last accessed and see if cache is still valid. This has impact on optimistic locking (needs discussion and thought)
+
+### System variables
+
+Currently, there are only process variables, scoped globally or local. Maybe we need a new kind: system variables, which don't show up in regular queries but can be used for technical solution (many solutions out in the wild depend on variables to get stuff done).
+
+### Data
+
+Bpmn 2.0 isn't great on the data front, it leaves a lot open to interpretation. We should offer a consistent data story. Once the data story is clear, connectors and service calls, modeling tools gets way easier in usage.
+
+### Custom extension elements
+
+With the BpmnModel being more prominent available everywhere, it should be easier to retrieve custom extension elements. People should be able to easily add custom extension elements and retrieve them. Maybe even provide some typing for it?
+
+### Real concurrency
+
+Asked since day 1: real concurrency. Which we've never looked into due to transaction problems and synchronization. Let's rediscuss if this still holds today. Look into lightweight solutions like Parseq (https://github.com/linkedin/parseq).
+
+### Forms
+
+The form properties should be deprecated (but still usable, remember backwards compatibility is king!), in favour of newer form approaches (based on json). This does mean we need a new UI to drive this all (coming from commercial?).
+
+### Easier process testing and the chaos monkey
+
+Currently, writing a unit test involves creating a process, putting it in the right place and running a certain path in the process. A very good addition would be to have a 'meta-notation' (maybe based on annotations) for describing an expected path (similar to bringing the process instance to a certain place in the process).This way, more complex processes can just be created in the modeler, dropped in a unit test and described what is expected.
+
+This leads to the next point: the chaos monkey. Who tries to find himself a way to the end of the process instance. Maybe the chaos monkey needs to be a unit test code generator, maybe not. 
