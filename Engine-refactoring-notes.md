@@ -20,11 +20,33 @@ Activiti v5 has shortcomings inherently to the commands and entity managers laye
 
 ## Backwards compatibility
 
-A copy of the activiti v5 engine was made in a module activiti5-compatibility. When this jar is on the classpath, a check will be done and effectively a new ProcessEngine based on the same config will be created, handling all entry points (process start, task complete) for data that is tagged as v5 data. This 'tag' happens during the execution of the upgrade script.
+A copy of the activiti v5 engine was made in a module activiti5-compatibility (AND package was changed to org.activiti5). When this jar is on the classpath, a check will be done and effectively a new ProcessEngine based on the same config will be created, handling all entry points (process start, task complete) for data that is tagged as v5 data. This 'tag' happens during the execution of the upgrade script.
+
+
 
 ## TODO's
 
-* Bring the branch up to date with the current master. This will not be easy due to package changes. Maybe create a big patch file and then change the package names everywhere?
+* **Bring the branch up to date with the current master. This will not be easy due to package changes. Maybe create a big patch file and then change the package names everywhere?**
+* SkipExpressions on sequenceflow (used to be on TransitionImpl). Probably need to be handled at runtime
+* condition expression at runtime
+* execution listeners on sequence flow
+* CdiEventSupportBpmnParseHandler : Commented out the bit with the transitionImpl. Must be revised.
+* revise methods om Process for searching elements. A bit unwieldy at the moment
+* revise ActivityExecution methods after more cleanup
+* Commented out quite a bit of cases in the StartEventParseHandler
+* Commented out quite a bit in BpmnActivityBehavior. Revise.
+* getCurrentFlowElement of ExecutionEntity needs to take in account when the proc def is not in the cache (or the cache must get smarter)
+* Implement process definition cache lookup correctly
+* StartProcessInstanceCmd: initiator from variable
+* Disabled StartEventHistoryParseHandler for now
+* Commented out quite a bit in DefaultHistoryManager and FlowNodeHistoryParseHandler
+* Commented EndEventParseHandler. Needs more love
+* Commented quite a bit of UserTaskParseHandler
+* Added TaskDefinitionParser to extract task definition logic from UserTaskParseHandler. But needs more copy pasting from bitbucket code. Problem is, TaskFormHandler has diverted a lot since then.
+* UserTaskHistoryParseHandler commented
+* TaskCompleteCmd commented out fireEvent and involvedUser
+* AbstractBpmnActivityBehavior commented out the hasCompensationHandler
+* commented out deleteHistoricProcessInstanceById in HistoricProcessInstanceEntityManager (otherwise deleteDeployment did not work).
 
 ## Ideas (yet to discuss further and prototype)
 
