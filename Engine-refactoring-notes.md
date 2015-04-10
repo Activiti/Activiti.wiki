@@ -1,5 +1,27 @@
 ## Core engine implementation
 
+Let's take the simplest process definition: none start event -> none end event and assume the process definition has been successfully deployed before. 
+
+The API and the services are compatibility with previous releases. So when calling a service method, eg RuntimeService.startProcessInstanceByKey(), this will - as before - go through a stack of 'wrappers' or Command Interceptors. These interceptors will be different for different environments and will take care of various things like starting a transaction before the logic and committing it afterwards. The logic itself is encapsulated in an implementation of the Command interface. One of CommandInterceptors will set up a CommandContext (this gives access to all internal classes and components and acts also as a 'bucket' of data during the lifetime of command execution) and an Agenda. 
+
+Generally, a Command (and the various classes it calls) will fetch and manipulate database data (entities) while continuing the process by putting operations on the agenda. For example, the StartProcessInstanceCmd will fetch the BpmnModel from the cache, get the first FlowElement to execute andd create an execution representing the process instance, and then puts an operation on the agenda:
+
+> commandContext.getAgenda().planContinueProcessOperation(execution);
+
+The inner most CommandInterceptor (aptly named CommandInvoker) will execute the actual Command logic. Beyond that, it has a _runloop_ that simply keeps taking operations from the agenda until no more are found.
+
+In the case of our simple example process definition, the _StartProcessInstanceCmd_ has created an execution to represent the ProcessInstance. It also has created an execution that is set to the first FlowElement (the none start event). The executions are basically used for two cases: to represent containers (eg process instance of embedded subprocess) and pointers to where the process instance is at. It is represented in the database as rows, with parent foreign keys, and thus forming an execution tree.
+
+As shown above, the operation being put on the agenda is the 'ContinueProcessOperation'. These are currently the operations:
+
+* ContinueProcessOperation: has a FlowElement. If the FlowElement is a sequence flow, it is followed. If it's a flow node (userTask, ServiceTask, etc), the ActivityBehaviour for that FlowNode (eg UserTaskActivityBehaviour) is fetched and execute. Most likely the behavior will put new operations on the agenda.
+* TakeOutgoingSequenceFlowsOperation : as the name implies, takes the current FlowElement and leaves it through all the sequence flow going out of it
+* TriggerExecutionOperation: takes the current FlowElement and fetches its ActivityBehavior. It then calls the trigger() operation (instead of the execute() method). Example: user task gets completed.
+* EndExecutionOperation: Operation executed when an execution reaches a point where it can't continue anymore. Destroys the execution and propagates to all parent scopes and cleans up various stuff.
+* DestroyScopeOperation: destroys a scope (embedded subprocess, task with a boundary, etc)
+* ExecuteInactiveBehaviorsOperation: some FlowElements will implement the InactiveActivityBehavior interface, which is kind of 'background' behavior. Eg checking if conditions apply where the FlowElement might be continued.
+
+
 ## Design goals
 
 The main design goals while refactoring the architecture of the core engine are:
