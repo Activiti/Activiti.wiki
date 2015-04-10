@@ -47,6 +47,16 @@ A copy of the activiti v5 engine was made in a module activiti5-compatibility (A
 * TaskCompleteCmd commented out fireEvent and involvedUser
 * AbstractBpmnActivityBehavior commented out the hasCompensationHandler
 * commented out deleteHistoricProcessInstanceById in HistoricProcessInstanceEntityManager (otherwise deleteDeployment did not work).
+* serviceTaskParseHandler. Commented out setFailedJobRetryTimeCycleValue (no idea what the purpose is)
+* TimerEventDefinitionParseHandler: commented out everything but the timers
+* StartProcessInstanceByMessageCmd: use of cache could be better
+
+## Internal chaanges
+
+* Introduced CachedEntityManager, which looks in the cache and in the db. There is a parent class for all entity managers now
+* Renamed runtimeService.signal to .trigger, to finally get rid of the confusion
+* Refactored Boundary Event Timer, really hacky solution with activityId is now gone. Added TriggerTimerEventJobHandler to processEngineConfiguration
+* Introduced InactiveActivityBehaviour (inclusive gw use case triggered it) for backgroup activity behaviors.
 
 ## Ideas (yet to discuss further and prototype)
 
@@ -103,4 +113,3 @@ The form properties should be deprecated (but still usable, remember backwards c
 Currently, writing a unit test involves creating a process, putting it in the right place and running a certain path in the process. A very good addition would be to have a 'meta-notation' (maybe based on annotations) for describing an expected path (similar to bringing the process instance to a certain place in the process).This way, more complex processes can just be created in the modeler, dropped in a unit test and described what is expected.
 
 This leads to the next point: the chaos monkey. Who tries to find himself a way to the end of the process instance. Maybe the chaos monkey needs to be a unit test code generator, maybe not. 
-
