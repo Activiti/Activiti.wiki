@@ -49,6 +49,7 @@ A copy of the activiti v5 engine was made in a module activiti5-compatibility (A
 ## TODO's
 
 * **Bring the branch up to date with the current master. This will not be easy due to package changes. Maybe create a big patch file and then change the package names everywhere?**
+* Remove PVM and internal model classes (ExecutionImpl, ActivityImpl) AFTER unit tests run.
 * SkipExpressions on sequenceflow (used to be on TransitionImpl). Probably need to be handled at runtime
 * condition expression at runtime
 * execution listeners on sequence flow
