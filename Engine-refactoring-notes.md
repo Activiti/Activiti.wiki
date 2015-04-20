@@ -130,6 +130,10 @@ Asked since day 1: real concurrency. Which we've never looked into due to transa
 
 The form properties should be deprecated (but still usable, remember backwards compatibility is king!), in favour of newer form approaches (based on json). This does mean we need a new UI to drive this all (coming from commercial?).
 
+### Runtime form variable mapping
+
+Now -> often a task local variable is used. Think about having a runtime mapper that is resolved at runtime for variable transformation instead of copying.
+
 ### Easier process testing and the chaos monkey
 
 Currently, writing a unit test involves creating a process, putting it in the right place and running a certain path in the process. A very good addition would be to have a 'meta-notation' (maybe based on annotations) for describing an expected path (similar to bringing the process instance to a certain place in the process).This way, more complex processes can just be created in the modeler, dropped in a unit test and described what is expected.
