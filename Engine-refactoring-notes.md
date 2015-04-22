@@ -74,6 +74,18 @@ A copy of the activiti v5 engine was made in a module activiti5-compatibility (A
 * serviceTaskParseHandler. Commented out setFailedJobRetryTimeCycleValue (no idea what the purpose is)
 * TimerEventDefinitionParseHandler: commented out everything but the timers
 * StartProcessInstanceByMessageCmd: use of cache could be better
+* Move all unit tests to AbstractActivitiTestCase
+* Further work out backwards compatibility
+* Post deploy behaviour? Instead of big if-else (eg timer start)
+* Revise event dispatching for enitities. Should all be in insert/delete
+* Variable scopes: think about local, but also scoped (subprocess, callactivity)
+* Variables multi instance: mapping? Create a transformation handler that is called automatically at end
+* Transient variables 
+* Think about exposing command context in ActivityBehavior instead of threadlocal
+* Remove old job executor?
+* Discuss: expressions at parse time? At runtime
+* TerminateEndEventActivityBehavior: deleteDataRelatedToExecution duplicated. Needs to be solved
+* JOB_EXECUTION_SUCCESS/FAILURE has been removed (did not fit operation with agenda approach). Fix.
 
 ## Internal chaanges
 
@@ -141,3 +153,5 @@ Now -> often a task local variable is used. Think about having a runtime mapper 
 Currently, writing a unit test involves creating a process, putting it in the right place and running a certain path in the process. A very good addition would be to have a 'meta-notation' (maybe based on annotations) for describing an expected path (similar to bringing the process instance to a certain place in the process).This way, more complex processes can just be created in the modeler, dropped in a unit test and described what is expected.
 
 This leads to the next point: the chaos monkey. Who tries to find himself a way to the end of the process instance. Maybe the chaos monkey needs to be a unit test code generator, maybe not. 
+
+# Native json support
