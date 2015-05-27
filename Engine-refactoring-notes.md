@@ -87,7 +87,7 @@ A copy of the activiti v5 engine was made in a module activiti5-compatibility (A
 * TerminateEndEventActivityBehavior: deleteDataRelatedToExecution duplicated. Needs to be solved
 * JOB_EXECUTION_SUCCESS/FAILURE has been removed (did not fit operation with agenda approach). Fix.
 
-## Internal chaanges
+## Internal changes
 
 * Introduced CachedEntityManager, which looks in the cache and in the db. There is a parent class for all entity managers now
 * Renamed runtimeService.signal to .trigger, to finally get rid of the confusion
