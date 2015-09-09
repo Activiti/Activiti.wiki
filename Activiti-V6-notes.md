@@ -87,14 +87,35 @@
 * Async History/log to big data stores (eg ES)?
 * Different model for history? Runtime: all in one database. History: different databases for different tenants.
 
+# BPMN
+
+* Ad-hoc subprocess
+* Event subprocess
+* Non-interrupting
+* Java-based gateway
+* Message intermediate throw event + better pool support
+* Event-based gateway parallel semantics
+* Escalation
+
+# Other
+
+Listeners:
+* Pre/post transaction commit
+* Pre/post execution listener/behaviour/delegate
+* Pre/post process first parse/ subsequent cache load
+
+
 
 # Core engine really awesome stuff
 
-_but potentially hard to do_
-
+* Allow for singletons (process engine scope - v5 semantics)/Stateful instances process definition scope / Stateful instances process instance scope
 * Projections (column selects) for Query API
 * Real concurrency for parallel constructs. Look at libs like Parseq.
 * Different engines behind one API. Tenant based?
+* Swap out behaviours, listeners, expressions at runtime
+  * With specific conditions
+  * Allow to patch in flight process instance by overriding behaviour
+
 
 
 # Deprecation
