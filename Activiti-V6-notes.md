@@ -97,6 +97,7 @@
 - VariableScopeImpl still needs some cleaning up
     - All entities should have a isDeleted(), can be used to save some processing power at the end
 - Move unit testes to new AbstractActivitiTestCase
+- verify database schema consistency
 - Revise the many TODO's in the code. Ideally, all todo's are gone for the final.
 
 **Compatibility**
