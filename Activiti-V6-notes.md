@@ -1,130 +1,114 @@
-# Tech debt
+**Engine rewrite**
 
-* Plenty of TODO's in the code. Revise and remove all of those.
-* Move to 4 spaces instead of 2 at a certain point
-* Check impact of LogMDC on engine execution. Parked it for now.
+- Get rid of the ThreadLocal usage in Context
+    - First tests seem to indicate for even a simple process definition (oneTask), up to 70 calls to Context.getContext() are made
+    - Performance impact is minimal or zero
+    - But the code will become way more cleaner and maintainable
+    - This does mean the services will need to move to the Session layer again, instantiation when needed
+    - Needs to be reviewed before final release, as it impacts interfaces such as ActivityBehavior and Entities
+- Process - forum post https://forums.activiti.org/content/activiti-6-pluggable-persistence-feedback en https://forums.activiti.org/content/switching-persistence-layer + blog comment http://www.jorambarrez.be/blog/2015/09/17/pluggable-persistence-in-activiti-6/#comments
+- Revise update + flush mechanism: now for a custom impl it's quite a bit of work. Review (and impl) if we could move this a layer higher.
+- Review ExecutionTree class and its usage
+- Rewrite history: no more listeners (like in v5, ActivityStart/EndHandler). Causes too much headaches.
+- Make storing of start/end time on historic elements consistent
+- All historic elements should have a userId column for keeping audit logs
+- Store more information in the runtime tables
+    - initiator on process instance, start times, etc.
+    - task: claim time
+    - On upgrade .. this does mean copying existing data to the runtime?
+- Store assignee audit history
+- Is EndExecution/DestroyScope needed? Can they be merged?
+- Have a way to enable 'debug' mode that shows time spent in operations / database / #sql queries / ...
 
+**New Features**
 
-# Core engine
+- Async history
+    - Instead of x rows, store one row with all info that gets processed later
+    - Easily portable to other async processing mechanisms (JMS, Redis, Hazelcast, etc)
+    - Store more history? Execution tree for example
+- Async event logging
+    - Similar to async history
+- Transient variables
+- Expose transaction lifecycle hookpoints (commit/rollback/etc).
+    - Use case: have a way to know a receive task is actually ready (and message back is not lost due to race conditions)
+    - Should be in combination with a task that is used to send out a message
+    - Allow to put 'logic' in this bucket (for example: sending of email is only done when transaction succeeded)
+- Pre/post execution listener hookpoint
+    - More hookpoints like that?
+- Parallel gw: build in locking that goes directly to the database, such that a retry can be built into the behaviour
+    - Should the parallel join be default async and exclusive?
+- Multi instance variable mapper (might be a v5 thing too?)
+- Dynamic tasks: add any task to the process instance on the root level
+- Support for adhoc subprocess (BPMN)
 
-* Discuss:  getNumberOfActiveChildExecutionsForExecution in EndExecutionOperation. Do we need to put that in the db as a column (the is_boundary_event)
-* Use the UUID db generator by default
-  * Do check the performance impact. Maybe there are alternatives (creating a pool of ids up front/async/...?)?
-* Revise and discuss number of operations: is EndExecution/DestroyScope needed? Try to get to the minimal number of operations or split up in smaller ones?
-* Revise event dispatching
-  * Now the if(isEventDispatchEndabled) is everywhere. Should become a oneliner.
-* Discuss: expressions at parse time vs at runtime?
-* Think about exposing command context and process engine config in ActivityBehavior instead of threadlocal
-* Revise methods on Process for searching elements. Always a for loop? Maybe put elements in a map for faster lookup?
-* Revise TaskDefinitionParser and TaskDefinition concept. The concept is not needed anymore.
-* Post deploy behaviour? Instead of big if-else (eg timer start). Should behaviours have a post-deploy method?
-* Should firing of ExecutionListeners be another Operation? 
-* Discuss: instance vs reuse for Java delegates
-  * Or allow both, configurable in process definition
-* Discuss: instance vs reuse for listeners. In v6 now is NEW instance!
-* We need an easier way of adding executing listeners at runtime through parse handlers
-* Disable events firing by default if it's on
-  * Group events in groups to disable/enable groups easily
-* Parallel GW -> locking which goes directly to db, such that a retry can be built in directly in the behaviour.
-* Discuss if ExecutionTree needs to be rewritten, ie using ExecutionEntities, this does mean we need to keep those on the entity itself (the children/parent) and they can be null sometimes? (unless we always preload the tree?)
-* Try out a static map of commands, which can easily be overridden by users
-* Execution tree fetching 
-  * Always? Configurable?
-  * Caching? With timestamp check on the root proc instance ... has optimistic locking consequences.
-* Add hookpoints for various lifecycle events
-  * pre/post transaction commit
-  * pre/post execution listener
-  * Think about more lifecycle hookpoints
-* Provide easier access to extension elements, now the BPMN model is prominent.
-* Add helper method/class to select a certain sequence flow easily in a JavaDelegate (see ThrowsExceptionBehavior)
-* Parallel join: default async true/exclusive true? With automatic retry (configurable # /  wait time)?
-* Allow for way/hook point to queue non-transactional stuff until the transaction is committed (eg email)
+**Performance**
 
+- Split (but first measure, of course) ACT_RU_JOB into table for timer and aync jobs
+    - Has been reported to do table scans on huge data sets
+- Review bulk delete
+    - Has been implemented, but led to deadlocks on MySQL.
+    - Seems to be working fine on postgres
+- Keeping flags to avoid extra deletes
+    - Doesn't this lead to more concurrent updates of the process instance?
+    - Or is there a way to do an append log that doesn't lead to optimistic locking in case of concurrency?
+    - Discuss: getNumberOfActiveChildExecutionsForExecution in EndExecutionOperation. Do we need to put that in the db as a column (the is_boundary_event)
+- Investigate execution tree fetching
+    - instead of getting execution at a time, see what impact is of fetching the whole tree
+    - probably needs to be configurable / process definition
+- Investigate execution tree caching
+    - In case of sticky sessions, it might make a lot of sense
+    - How to validate a tree is still valid?
+        - Execution id's should contain version/timestamp info?
+- Compare and measure difference between v5 and v6 processes: measure and profile!
 
-# Unit testing
+**Decisions**
 
-* Move all unit tests to new AbstractActivitiTestCase
-* Have a way to enable 'debug' mode that displays agenda operations, timings, and sql queries. Ideally a report on how much % of time is spent in logic vs % in db.
-* Currently, writing a unit test involves creating a process, putting it in the right place and running a certain path in the process. A very good addition would be to have a 'meta-notation' (maybe based on annotations) for describing an expected path (similar to bringing the process instance to a certain place in the process).This way, more complex processes can just be created in the modeler, dropped in a unit test and described what is expected.
-* The chaos monkey. Who tries to find himself a way to the end of the process instance. Maybe the chaos monkey needs to be a unit test code generator, maybe not.
+- Should the old job executor be removed in v6?
+    - Old jobexecutor -> in cluster spreads loads
+    - New job executor -> lock time expired or empty (how about indices .... 2 queries instead of one)
+    - Option to disable direct execution on async executor
+- Same for Listeners (execution/task) / activity behaviours
+    - All instantiated during parsing
+    - Fix threading issue for classdelegate (line 142)
+- Move to 4 spaces
+    - We did it, but then went back due to merge conflicts between v5 commits and v6
+    - Let's do it just before the final release
+- Use UUID id generator by default (we know it's better for performance)
+    - Feels like a good idea
+    - Performance impact?
+        - measure difference first
+    - Generate UUID's before they are being used in a pool or some sort?
 
+**Small Todo's**
 
+- IoSpecificaction/data objects has not yet been rewritten (still old way of parsing)
+- Check deleteReason usage ánd provide interface with potential values
+- Lookup of flow elements happens a lot: us a map instead of always iterating the elements
+- Add convenience methods to easily add an execution listener/task listener during parsing (now: hassle with ActivitiListener)
+- Firing of execution listeners code is duplicated, should be consolidated
+- Now, the BpmnDeployer has a bit of 'special' logic dependening on the process definition. Review if this should be done by adding 'post deploy behaviour' to activityBehaviours
+- What is the QueryVariables class doing? Can it be removed?
+- Provide easier access to ExtensionElements (now it's quite low-level)
+- Add a helper util method/class to easily select a sequence flow (in a behaviour) : see ThrowsExceptionBehavior
+- Disable event firing by default.
+    - Review if it's easy to enable/disable events right now
+- Event dispatcher needs to become one-liner: now the if check is scattered everywhere
+- Timer calculation with repeat is bit hard now. Switch to storing the previous executed date and calculate from there.
+- VariableScopeImpl still needs some cleaning up
+    - All entities should have a isDeleted(), can be used to save some processing power at the end
+- Move unit testes to new AbstractActivitiTestCase
+- Revise the many TODO's in the code. Ideally, all todo's are gone for the final.
 
-# Variables
+**Compatibility**
 
-* Variable scopes: think about local, but also scoped (subprocess, callactivity)
-* Native json variable support
-* Variables multi instance: mapping? Create a transformation handler that is called automatically at end
-* Transient variables
-* System variables
+- More upgrade/compatibility tests
 
+**Documentation**
 
-# Persistence
-
-* Bulk delete for all entities. Disabled now as it didn't work properly on MySQL
-* IsDeleted() toevoegen op alle entities. Use it when trying to do a delete. Saves some processing power later on the way.
-* Avoid delete queries that do nothing
-  * Keep track how many tasks/jobs/... exist for a given process instance. Will have impact on optimistic locking.
-
-# Scripting
-
-* Add Rhino integration. Stop depending on JDK javascript engine, too much troubles with that between JDK versions.
-
-
-# Dynamic process definitions
-
-* Dynamic task/subprocesses
-* Dynamic creation of new process definition at runtime. Is it a new entry in the proc def table? Would be powerful.
-
-
-# History
-
-* Is ActivityInstanceEndHandler needed (and similar handlers)? Bake it in directly? Would probably be better.
-  * History has proven that it's not a good idea. Refactor!
-* Store start time / end time on every historic element. Now it's mixed and not consequent.
-* Revise what is stored. Wouldn't it make sense to keep an exact copy of the executions?
-* Async History
-* Async History/log to big data stores (eg ES)?
-* Different model for history? Runtime: all in one database. History: different databases for different tenants.
-
-# BPMN
-
-* Ad-hoc subprocess
-* Event subprocess
-* Non-interrupting
-* Java-based gateway
-* Message intermediate throw event + better pool support
-* Event-based gateway parallel semantics
-* Escalation
-
-# Other
-
-Listeners:
-* Pre/post transaction commit
-* Pre/post execution listener/behaviour/delegate
-* Pre/post process first parse/ subsequent cache load
-
-
-
-# Core engine really awesome stuff
-
-* Allow for singletons (process engine scope - v5 semantics)/Stateful instances process definition scope / Stateful instances process instance scope
-* Projections (column selects) for Query API
-* Real concurrency for parallel constructs. Look at libs like Parseq.
-* Different engines behind one API. Tenant based?
-* Swap out behaviours, listeners, expressions at runtime
-  * With specific conditions
-  * Allow to patch in flight process instance by overriding behaviour
-
-
-
-# Deprecation
-
-* Remove old job executor?
-
-
-# Docs
-
-* Document RetryInterecptor
-* Start with new guide. Core engine docs. Examples. Stories.
-
+- Migration Guide
+- Doc migration: setAssignee/setOwner/resolve/delegate methodsare gone in v6 for execution listener/script
+    - They do not set correct history
+- Terminate Multi Instance (6 only feature)
+- New interfaces (entityManagers and such) need to be javadocced
+- Json variable needs to be documented
+- Rewrite user guide for v6.
