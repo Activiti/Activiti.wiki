@@ -85,6 +85,7 @@ https://github.com/Activiti/Activiti/issues/782
 
 **Small Todo's**
 
+- Simplify job acquire queries by moving suspension state to job
 - IoSpecificaction/data objects has not yet been rewritten (still old way of parsing)
 - Check deleteReason usage ánd provide interface with potential values
 - Lookup of flow elements happens a lot: us a map instead of always iterating the elements
