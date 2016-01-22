@@ -1,3 +1,7 @@
+**Bugs**
+
+https://github.com/Activiti/Activiti/issues/782
+
 **Engine rewrite**
 
 - Get rid of the ThreadLocal usage in Context
