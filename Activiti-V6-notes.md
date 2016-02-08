@@ -10,7 +10,6 @@ https://github.com/Activiti/Activiti/issues/782
     - But the code will become way more cleaner and maintainable
     - This does mean the services will need to move to the Session layer again, instantiation when needed
     - Needs to be reviewed before final release, as it impacts interfaces such as ActivityBehavior and Entities
-- Process - forum post https://forums.activiti.org/content/activiti-6-pluggable-persistence-feedback en https://forums.activiti.org/content/switching-persistence-layer + blog comment http://www.jorambarrez.be/blog/2015/09/17/pluggable-persistence-in-activiti-6/#comments
 - Revise update + flush mechanism: now for a custom impl it's quite a bit of work. Review (and impl) if we could move this a layer higher.
 - Review ExecutionTree class and its usage
 - Rewrite history: no more listeners (like in v5, ActivityStart/EndHandler). Causes too much headaches.
