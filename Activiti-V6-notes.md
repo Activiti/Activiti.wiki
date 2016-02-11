@@ -27,6 +27,7 @@
 - Check deleteReason usage ánd provide interface with potential values
 - Disable event firing by default. Enabled it when a listener gets registered
 - Event listener if-enabled check needs to be applied everywhere
+- Process definition suspension not working when running on multiple nodes. Enough to cache the BPMN model and not the entity?
 - More upgrade/compatibility tests
 
 ## Post 6.0
