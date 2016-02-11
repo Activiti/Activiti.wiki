@@ -58,4 +58,5 @@
 - Terminate Multi Instance (6 only feature)
 - New interfaces (entityManagers and such) need to be javadocced
 - Json variable needs to be documented
+- EngineServices are removed. Should use ProcessEngineConfiguration.getRuntimeService for example.
 - Rewrite user guide for v6.
