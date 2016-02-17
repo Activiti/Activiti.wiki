@@ -11,3 +11,17 @@ By default, xa is not enabled on postgres. To enable XA:
 * Set 'max_prepared_transactions' to some value (we chose 10)
 * /etc/init.d/posgresql-9.0 stop
 * /etc/init.d/posgresql-9.0 start
+
+On new jenkins box:
+
+pg_ctl stop -D /var/lib/pgsql/data
+waiting for server to shut down....................... done
+server stopped
+
+pg_ctl start -D /var/lib/pgsql/data
+server starting
+
+pg_ctl status -D /var/lib/pgsql/data
+pg_ctl: server is running (PID: 5395)
+/usr/bin/postgres "-D" "/var/lib/pgsql/data"
+
