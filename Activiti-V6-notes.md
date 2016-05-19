@@ -49,6 +49,7 @@
     - ActivityBehaviour package is changed 
     - CommandContextCloseListener interface change
     - Context.getCommandContext.getTransactionContext -> now on Context
+    - DelegateExpression: default is MIXED (compatibility in v5)
 - Doc migration: setAssignee/setOwner/resolve/delegate methods are gone in v6 for execution listener/script
     - They do not set correct history
 - Terminate Multi Instance (6 only feature)
