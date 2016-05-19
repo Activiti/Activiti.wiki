@@ -28,6 +28,7 @@
 ## Post 6.0
 
 - Store assignee audit history
+- Differentiate between task delete time and task completion time (similar for other concepts like process instance too)
 - Transient variables
 - Async history
     - Instead of x rows, store one row with all info that gets processed later
