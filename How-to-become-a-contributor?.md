@@ -6,13 +6,13 @@ If you indicate a constructive proposal of how we could improve it, even better.
 
 If you have an idea for a code contribution, just follow the steps below.
 
-Signing a contributor agreement
+1. Signing a contributor agreement
 
-In order for us to be able to accept your contributions, we need you to sign a [contributor agreement](http://activiti.org/Alfresco_Contribution_Agreement.pdf). Download, print, sign, scan an individual contributor agreement. Then send the signed scan to tijs.rademakers AT alfresco dot com.
+   In order for us to be able to accept your contributions, we need you to sign a [contributor agreement]    (http://activiti.org/Alfresco_Contribution_Agreement.pdf). Download, print, sign, scan an individual contributor     agreement. Then send the signed scan to tijs.rademakers AT alfresco dot com.
 
-Guidelines
+1. Guidelines
 
-The 2 most important communication channels with the team are the developer forum and our [jira](https://activiti.atlassian.net/) issues repository.
+  The 2 most important communication channels with the team are the developer forum and our [jira]   (https://activiti.atlassian.net/) issues repository.
 
 Create an issue in our jira issues repository or comment on an existing issue for the work that you plan to commit. Explain what you plan to do and ask for feedback.
 
