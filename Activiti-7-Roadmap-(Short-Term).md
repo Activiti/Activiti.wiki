@@ -32,8 +32,7 @@
   - AWS example demonstrating all these services in action
 
 
-## Milestone #1 – 28th August 2017
-## Milestone #2 – 29th September 2017
+## Milestone #2 – 29th September 2017
 
   - Event Store for Runtime Information – initial version
     - Decoupled query module based on events sourcing and rolling snapshots
