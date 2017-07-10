@@ -10,6 +10,7 @@
     - businessKey
     - suspended
     - processDefinitionId
+    - processDefinitionKey
   - Task
     - 
 
