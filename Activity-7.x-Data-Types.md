@@ -13,6 +13,9 @@
     - processDefinitionKey
   - Task
     - 
+  - ProcessInstanceVariables
+    - processInstanceId
+    - inputVariables
 
 
 - Commands
