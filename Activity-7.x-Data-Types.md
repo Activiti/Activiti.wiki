@@ -1,7 +1,10 @@
 ## Process Engine
 - Core Types
   - ProcessDefinition
-    - 
+    - id
+    - name
+    - version
+    - deployementId
   - ProcessInstance
     - 
   - Task
