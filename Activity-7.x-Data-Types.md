@@ -4,9 +4,12 @@
     - id
     - name
     - version
-    - deployementId
+    - deploymentId
   - ProcessInstance
-    - 
+    - id
+    - businessKey
+    - suspended
+    - processDefinitionId
   - Task
     - 
 
