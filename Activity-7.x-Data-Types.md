@@ -4,32 +4,50 @@
     - id
     - name
     - version
-    - deploymentId
+    - description
+    - (variableDefinitions)
+    - resource links
+      - start process
   - ProcessInstance
     - id
+    - name
+    - description
+    - startDate
+    - initiator
     - businessKey
-    - suspended
+    - status
     - processDefinitionId
-    - processDefinitionKey
+    - resources links
+      - processDefinition
+      - tasks
+      - variables
+      - actions (suspend, resume, signal)
+
   - Task
     - id
     - assignee
+    - owner
     - name
     - description
-    - createTime
+    - createdDate
     - dueDate
     - priority
-    - taskDefinitionKey
     - processDefinitionId
     - processInstanceId
+    - resources links
+      - processInstance
+      - variables
+      - claim
+      - release
+      - complete 
   - ProcessInstanceVariables
     - processInstanceId
-    - inputVariables
+    - variables
 
 
 - Commands
   - StartProcessInfo
-    - processDefinitionKey
+    - processDefinitionId
     - variables
   - SignalProcessesInfo
     - name
