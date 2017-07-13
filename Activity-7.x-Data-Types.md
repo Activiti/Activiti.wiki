@@ -30,6 +30,7 @@
     - name
     - description
     - createdDate
+    - claimedDate
     - dueDate
     - priority
     - processDefinitionId
@@ -46,15 +47,13 @@
 
 
 - Commands
-  - StartProcessInfo
+  - StartProcessCmd
     - processDefinitionId
     - variables
-  - SignalProcessesInfo
+  - SignalProcessesCmd
     - name
     - inputVariables
-  - ClaimTaskInfo
-    - assignee
-  - CompleteTaskInfo
+  - CompleteTaskCmd
     - inputVariables
 
 - Events
