@@ -1,32 +1,23 @@
-## Process Engine
-- Core Types
+## Activiti Services Data Types
+- Core Types (org.activiti.services.core.model)
   - ProcessDefinition
     - id
     - name
-    - version
     - description
-    - (variableDefinitions)
-    - resource links
-      - start process
+    - version
   - ProcessInstance
     - id
     - name
     - description
-    - startDate
+    - processDefinitionId
     - initiator
+    - startDate
     - businessKey
     - status
-    - processDefinitionId
-    - resources links
-      - processDefinition
-      - tasks
-      - variables
-      - actions (suspend, resume, signal)
-
   - Task
     - id
-    - assignee
     - owner
+    - assignee
     - name
     - description
     - createdDate
@@ -35,22 +26,17 @@
     - priority
     - processDefinitionId
     - processInstanceId
-    - resources links
-      - processInstance
-      - variables
-      - claim
-      - release
-      - complete 
+    - parentTaskId
+    - status
   - ProcessInstanceVariables
     - processInstanceId
-    - variables
-
+    - variables (Map)
 
 - Commands
-  - StartProcessCmd
+  - StartProcessInstanceCmd
     - processDefinitionId
     - variables
-  - SignalProcessesCmd
+  - SignalProcessInstancesCmd
     - name
     - inputVariables
   - CompleteTaskCmd
@@ -59,7 +45,6 @@
 - Events
   - ProcessEngineEvent (Parent)
     - 
-
 
 
 
