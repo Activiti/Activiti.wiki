@@ -41,10 +41,15 @@
     - inputVariables
   - CompleteTaskCmd
     - inputVariables
+  - ClaimTaskCmd
+  - ReleaseTaskCmd
+  - SuspendProcessInstanceCmd
+    - processDefinitionId
+  - ActivateProcessInstanceCmd
+    - processDefinitionId
 
 - Events
   - ProcessEngineEvent (Parent)
   - 
-
 
 
