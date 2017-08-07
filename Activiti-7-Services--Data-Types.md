@@ -32,22 +32,6 @@
     - processInstanceId
     - variables (Map)
 
-- Commands
-  - StartProcessInstanceCmd
-    - processDefinitionId
-    - variables
-  - SignalProcessInstancesCmd
-    - name
-    - inputVariables
-  - CompleteTaskCmd
-    - inputVariables
-  - ClaimTaskCmd
-  - ReleaseTaskCmd
-  - SuspendProcessInstanceCmd
-    - processDefinitionId
-  - ActivateProcessInstanceCmd
-    - processDefinitionId
-
 - Events
   - https://github.com/Activiti/Activiti/wiki/Activiti-7-Audit-events  
 
