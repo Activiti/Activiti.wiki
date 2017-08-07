@@ -32,6 +32,3 @@
     - processInstanceId
     - variables (Map)
 
-- Events
-  - https://github.com/Activiti/Activiti/wiki/Activiti-7-Audit-events  
-
