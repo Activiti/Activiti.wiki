@@ -1,0 +1,15 @@
+- Commands
+  - StartProcessInstanceCmd
+    - processDefinitionId
+    - variables
+  - SignalProcessInstancesCmd
+    - name
+    - inputVariables
+  - CompleteTaskCmd
+    - inputVariables
+  - ClaimTaskCmd
+  - ReleaseTaskCmd
+  - SuspendProcessInstanceCmd
+    - processDefinitionId
+  - ActivateProcessInstanceCmd
+    - processDefinitionId
