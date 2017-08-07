@@ -1,7 +1,7 @@
 Get in touch if you want to participate and define the future of the Activiti project. 
 For more information visit https://salaboy.com/2017/07/05/activiti-7-kick-off-roadmap/
 
-## Milestone #0 – 31 July 2017
+## Milestone #0 – July 2017 - Ended 
 
  - Clean up Activity
    - Repository cleanup & restructuring
@@ -23,24 +23,26 @@ For more information visit https://salaboy.com/2017/07/05/activiti-7-kick-off-ro
   - Identity Management and SSO (KeyCloak research in progress) – initial integration
   - First Release Process
 
-## Milestone #1 – 28th August 2017
+## Milestone #1 – August 2017
 
   - Domain API + HAL API + Runtime Bundle
     - Source/Producer of Integration Events
-    - (Source/Producer of Async Job Executions)
   - Event Store for Runtime Information – initial implementation
   - Gateway (Zuul research in progress) – Initial configuration and infrastructure
   - Application & Service Registry (Eureka research in progress) – Initial configuration and infrastructure
   - Tracer (Zipkin research in progress) – Initial configuration and infrastructure
-  - AWS example demonstrating all these services in action
+  - AWS / CloudFoundry 
 
 
-## Milestone #2 – 29th September 2017
+## Milestone #2 – September 2017
 
-  - Event Store for Runtime Information – initial version
-    - Decoupled query module based on events sourcing and rolling snapshots
-    - We should be able to query the current state of processes and tasks without talking with the engine
-  - Application Service / Case Management Features – initial version
-    - Provide basic case management constructs
-    - Provide coordination between different process runtime bundles
-    - Deal with versioning, upgrades and case management like behaviours
+  - Distributed Notification Service (Design and Initial Implementation)
+  - Application Service – initial version
+     - Provide basic case management constructs
+     - Provide coordination between different process runtime bundles
+     - Deal with versioning, upgrades and case management like behaviours
+
+## Milestone #3 - October 2017
+ - Application Service – second iteration
+ - New Decision Runtime Design and Initial Implementation
+ - Distributed Model Repository Service (Design and Initial Implementation)
