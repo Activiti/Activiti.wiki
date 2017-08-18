@@ -11,9 +11,9 @@ These events can be found in the activiti-services-events module.
 * [TaskAssignedEvent](https://github.com/Activiti/Activiti/blob/master/activiti-services/activiti-services-events/src/main/java/org/activiti/services/events/TaskAssignedEvent.java)
 * [TaskCompletedEvent](https://github.com/Activiti/Activiti/blob/master/activiti-services/activiti-services-events/src/main/java/org/activiti/services/events/TaskCompletedEvent.java)
 * [VariableCreatedEvent](https://github.com/Activiti/Activiti/blob/master/activiti-services/activiti-services-events/src/main/java/org/activiti/services/events/VariableCreatedEvent.java)
-* VariableUpdatedEvent
-* VariableDeletedEvent
-* SequenceFlowTakenEvent
+* [VariableUpdatedEvent](https://github.com/Activiti/Activiti/blob/master/activiti-services/activiti-services-events/src/main/java/org/activiti/services/events/VariableUpdatedEvent.java)
+* [VariableDeletedEvent](https://github.com/Activiti/Activiti/blob/master/activiti-services/activiti-services-events/src/main/java/org/activiti/services/events/VariableDeletedEvent.java)
+* [SequenceFlowTakenEvent](https://github.com/Activiti/Activiti/blob/master/activiti-services/activiti-services-events/src/main/java/org/activiti/services/events/SequenceFlowTakenEvent.java)
 
 ## Not covered
 * ActivityCancelledEvent
