@@ -1,7 +1,7 @@
 Events are emitted by the process engine using a message queue so external components can react to them.
-All these events implements the org.activiti.services.core.model.events.ProcessEngineEvent interface.
+All these events implements the [org.activiti.services.core.model.events.ProcessEngineEvent](https://github.com/Activiti/Activiti/blob/master/activiti-services/activiti-services-api/src/main/java/org/activiti/services/api/events/ProcessEngineEvent.java) interface.
 
-These events can be found in the activiti-services-events module. 
+These events can be found in the [activiti-services-events](https://github.com/Activiti/Activiti/blob/master/activiti-services/activiti-services-events/) module. 
 
 * [ActivityStartedEvent](https://github.com/Activiti/Activiti/blob/master/activiti-services/activiti-services-events/src/main/java/org/activiti/services/events/ActivityStartedEvent.java) 
 * [ActivityCompletedEvent](https://github.com/Activiti/Activiti/blob/master/activiti-services/activiti-services-events/src/main/java/org/activiti/services/events/ActivityCompletedEvent.java)
