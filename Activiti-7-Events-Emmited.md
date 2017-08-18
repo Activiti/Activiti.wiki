@@ -3,7 +3,7 @@ All these events implements the org.activiti.services.core.model.events.ProcessE
 
 These events can be found in the activiti-services-events module. 
 
-* ActivityStartedEvent [https://github.com/Activiti/Activiti/blob/master/activiti-services/activiti-services-events/src/main/java/org/activiti/services/events/ActivityStartedEvent.java]
+* (https://github.com/Activiti/Activiti/blob/master/activiti-services/activiti-services-events/src/main/java/org/activiti/services/events/ActivityStartedEvent.java)[ActivityStartedEvent]
 * ActivityCompletedEvent [https://github.com/Activiti/Activiti/blob/master/activiti-services/activiti-services-events/src/main/java/org/activiti/services/events/ActivityCompletedEvent.java]
 * ProcessStartedEvent
 * ProcessCompletedEvent
