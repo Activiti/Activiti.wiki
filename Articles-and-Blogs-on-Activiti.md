@@ -1,5 +1,6 @@
 **2017**
 * [Introduction to Activiti with Spring](http://www.baeldung.com/spring-activiti) at Baeldung
+* [Cloud Native Java]( http://shop.oreilly.com/product/0636920038252.do) by Josh Long - not an Activiti book but Activiti features prominently
 
 **2016**
 * [Orchestrating Work with Activiti and Spring Integration](https://spring.io/blog/2016/02/07/orchestrating-work-with-activiti-and-spring-integration), by Josh Long
