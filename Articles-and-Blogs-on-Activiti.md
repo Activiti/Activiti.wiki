@@ -1,3 +1,12 @@
+**2017**
+* [Introduction to Activiti with Spring](http://www.baeldung.com/spring-activiti) at Baeldung
+
+**2016**
+* [Orchestrating Work with Activiti and Spring Integration](https://spring.io/blog/2016/02/07/orchestrating-work-with-activiti-and-spring-integration), by Josh Long
+
+**2015**
+* [Getting Started with Activiti and Spring Boot](https://spring.io/blog/2015/03/08/getting-started-with-activiti-and-spring-boot), by Joram Barrez
+
 **2014**
 
 * [JMX feature added to Activiti](http://tech.blog.saeidmirzaei.com/?p=251), by Saeid Mirzaei
