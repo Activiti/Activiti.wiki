@@ -1,9 +1,9 @@
 Get in touch if you want to participate and define the future of the Activiti project. 
 For more information visit our [Original Roadmap](https://salaboy.com/2017/07/05/activiti-7-kick-off-roadmap/) and the following updates. We are currently working on what is described in this page. 
 
-[Update #3 (October 2017)](https://salaboy.com/2017/10/02/activiti-7-roadmap-update-31017/)
-[Update #2 (September 2017)](http://salaboy.com/2017/09/04/activity-7-roadmap-update-10917/)
-[Update #1 (August 2017)](https://salaboy.com/2017/08/01/activiti-7-roadmap-update-1817/)
+- [Update #3 (October 2017)](https://salaboy.com/2017/10/02/activiti-7-roadmap-update-31017/)
+- [Update #2 (September 2017)](http://salaboy.com/2017/09/04/activity-7-roadmap-update-10917/)
+- [Update #1 (August 2017)](https://salaboy.com/2017/08/01/activiti-7-roadmap-update-1817/)
 
 ## Milestone #0 – July 2017 – Ended
 - Clean up Activiti
