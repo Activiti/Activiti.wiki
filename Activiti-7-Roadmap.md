@@ -1,11 +1,11 @@
 Get in touch if you want to participate and define the future of the Activiti project. 
-For more information visit https://salaboy.com/2017/07/05/activiti-7-kick-off-roadmap/
+For more information visit our [Original Roadmap](https://salaboy.com/2017/07/05/activiti-7-kick-off-roadmap/) and the following updates. We are currently working on what is described in this page. 
 
-Update #2 (September 2017): http://salaboy.com/2017/09/04/activity-7-roadmap-update-10917/
-Update #1 (August 2017): https://salaboy.com/2017/08/01/activiti-7-roadmap-update-1817/
+[Update #3 (October 2017)](https://salaboy.com/2017/10/02/activiti-7-roadmap-update-31017/)
+[Update #2 (September 2017)](http://salaboy.com/2017/09/04/activity-7-roadmap-update-10917/)
+[Update #1 (August 2017)](https://salaboy.com/2017/08/01/activiti-7-roadmap-update-1817/)
 
 ## Milestone #0 – July 2017 – Ended
-
 - Clean up Activiti
 - Domain API + HAL API + Runtime Bundle
    - process definitions
@@ -17,7 +17,6 @@ Update #1 (August 2017): https://salaboy.com/2017/08/01/activiti-7-roadmap-updat
 - First Release Process
 
 ## Milestone #1 – August 2017 – Ended
-
 - Domain API + HAL API + Runtime Bundle
   - Improvements, refinements and additions
 - Query Service: Event Store for Runtime Information
@@ -30,31 +29,42 @@ Update #1 (August 2017): https://salaboy.com/2017/08/01/activiti-7-roadmap-updat
   - All Services are Docker Enabled
   - All Services can be deployed into Kubernetes
 - Cloud Examples
-## Milestone #2 – September 2017 – In Progress
+
+## Milestone #2 – September 2017 – Ended
 - Domain API + HAL API + Runtime Bundle
-  - Integration Events & Cloud Connectors
+- Audit Service Mongo DB alternative
+- GraphQL review in progress
 - Release to Maven Central
-- Distributed Notification Service (Design and Initial Implementation)
 - Infrastructure Enabled Services
-  - Tracer (Zipkin)
-  - ELK Stack support (optional)
-- Activiti Cloud Documentation
+  - Helm Charts
+  - Cloud Documentation
+  - Cloud Examples Improvements
 - Validation Examples
   - AWS
-  - CloudFoundry
-## Milestone #3 – October 2017
+  - Kubernetes / Minikube
+  - Docker Compose
 
-- Application Context Service – initial version
-  - Provide basic case management constructs
+## Milestone #3 – October 2017 - In Progress
+- Refactor Activiti Cloud Services
+- Process Def & Instance Security model
+- Activiti Cloud Connectors
+  - Process Engine refactoring to avoid JavaDelegates and classpath extensions
+  - Kubernetes Service ready
+- Model Repository Service (Design and Initial Implementation)
+- Form Service (Initial discussions and planning)
+
+## Milestone #4 - November 2017
+- Polyglot Connectors Examples
+- Application Context Service - (Design and Initial Implementation)
   - Publish/Deploy Runtime Bundle Service
-- Distributed Model Repository Service (Design and Initial Implementation)
+- Process Engine Clean ups and refactoring
+   - BPMN2 Extensions
+   - History Service
+   - Job Executor
+   - Timers
+   - Emails Service
 
-## Milestone #4 – November 2017
-
+## Milestone #5 - December 2017
+- Deployment Service & Pipeline (design and initial implementation)
 - New Decision Runtime Design and Initial Implementation
-- Process Engine Clean-ups and refactoring
-  - BPMN2 Extensions
-  - History Service
-  - Job Executor
-  - Timers
-  - Emails Service
+- Polyglot MicroProcessRuntime PoC
