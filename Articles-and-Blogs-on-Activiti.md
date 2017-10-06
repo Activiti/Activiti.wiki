@@ -11,6 +11,7 @@
 
 **2015**
 * [Getting Started with Activiti and Spring Boot](https://spring.io/blog/2015/03/08/getting-started-with-activiti-and-spring-boot), by Joram Barrez
+* [Pluggable persistence in Activiti 6](https://www.javacodegeeks.com/2015/09/pluggable-persistence-in-activiti-6.html), by Joram Barrez
 
 **2014**
 
