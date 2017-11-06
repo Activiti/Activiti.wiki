@@ -1,6 +1,7 @@
 Get in touch if you want to participate and define the future of the Activiti project. 
 For more information visit our [Original Roadmap](https://salaboy.com/2017/07/05/activiti-7-kick-off-roadmap/) and the following updates. We are currently working on what is described in this page. 
 
+- [Update #4 (November 2017)](https://salaboy.com/2017/11/06/activiti-activiti-cloud-roadmap-update-61117/)
 - [Update #3 (October 2017)](https://salaboy.com/2017/10/02/activiti-7-roadmap-update-31017/)
 - [Update #2 (September 2017)](http://salaboy.com/2017/09/04/activity-7-roadmap-update-10917/)
 - [Update #1 (August 2017)](https://salaboy.com/2017/08/01/activiti-7-roadmap-update-1817/)
@@ -53,18 +54,36 @@ For more information visit our [Original Roadmap](https://salaboy.com/2017/07/05
 - Model Repository Service (Design and Initial Implementation)
 - Form Service (Initial discussions and planning)
 
-## Milestone #4 - November 2017
-- Polyglot Connectors Examples
-- Application Context Service - (Design and Initial Implementation)
-  - Publish/Deploy Runtime Bundle Service
-- Process Engine Clean ups and refactoring
-   - BPMN2 Extensions
-   - History Service
-   - Job Executor
-   - Timers
-   - Emails Service
+## Milestone #4 - November 2017 - In Progress-
+- *Runtime Bundle & Services Hardening*
+	- *Process Def & Instance Security model*
+	- *Contracts and Rest Docs*
+	- *Feign Clients Examples and tutorials*
+	- *Tracing Integration*
+- *Activiti Cloud Connectors Examples*
+- *JHipster Integration and Examples*
+- *Application Context Service* - (Design and Initial Implementation)
+	- Publish/Deploy/Group Runtime Bundle Service
+	- Case Management Constructs (Design and PoC)
+- *Notification Service* - Initial Implementation
+- *Process Model Service* - Initial Implementation
+- *Form Runtime Service + Cloud Starter*
+- *Kubernetes & AWS deployments improvements*
 
 ## Milestone #5 - December 2017
-- Deployment Service & Pipeline (design and initial implementation)
-- New Decision Runtime Design and Initial Implementation
-- Polyglot MicroProcessRuntime PoC
+- *Application Context Service* 
+	- Case Management Scenarios 
+- *Form Model Service* - Initial Implementation
+- *Decision Model Service* - Initial Implementation
+- *New Decision Runtime* (Design and Initial Implementation)
+- *Back to Basics Examples*
+
+## Milestone #6 - January 2018
+ - *Polyglot MicroProcessEngine PoC*
+ - *Deployment Service & Pipeline* (Design and initial implementation)
+ - *Process Engine Clean ups and refactoring*
+	- BPMN2 Extensions
+	- History Service
+	- Job Executor
+	- Timers
+	- Emails Service
