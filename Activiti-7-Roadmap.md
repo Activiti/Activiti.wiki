@@ -56,33 +56,33 @@ For more information visit our [Original Roadmap](https://salaboy.com/2017/07/05
 - Form Service (Initial discussions and planning)
 
 ## Milestone #4 - November 2017 - In Progress -
-- *Runtime Bundle & Services Hardening*
-	- *Process Def & Instance Security model*
-	- *Contracts and Rest Docs*
-	- *Feign Clients Examples and tutorials*
-	- *Tracing Integration*
-- *Activiti Cloud Connectors Examples*
-- *JHipster Integration and Examples*
-- *Application Context Service* - (Design and Initial Implementation)
+- Runtime Bundle & Services Hardening
+	- Process Def & Instance Security model
+	- Contracts and Rest Docs*
+	- Feign Clients Examples and tutorials
+	- Tracing Integration
+- Activiti Cloud Connectors Examples
+- JHipster Integration and Examples
+- Application Context Service - (Design and Initial Implementation)
 	- Publish/Deploy/Group Runtime Bundle Service
 	- Case Management Constructs (Design and PoC)
-- *Notification Service* - Initial Implementation
-- *Process Model Service* - Initial Implementation
-- *Form Runtime Service + Cloud Starter*
-- *Kubernetes & AWS deployments improvements*
+- Notification Service - Initial Implementation
+- Process Model Service - Initial Implementation
+- Form Runtime Service + Cloud Starter
+- Kubernetes & AWS deployments improvements
 
 ## Milestone #5 - December 2017
-- *Application Context Service* 
+- Application Context Service
 	- Case Management Scenarios 
-- *Form Model Service* - Initial Implementation
-- *Decision Model Service* - Initial Implementation
-- *New Decision Runtime* (Design and Initial Implementation)
-- *Back to Basics Examples*
+- Form Model Service - Initial Implementation
+- Decision Model Service - Initial Implementation
+- New Decision Runtime (Design and Initial Implementation)
+- Back to Basics Examples
 
 ## Milestone #6 - January 2018
- - *Polyglot MicroProcessEngine PoC*
- - *Deployment Service & Pipeline* (Design and initial implementation)
- - *Process Engine Clean ups and refactoring*
+ - Polyglot MicroProcessEngine PoC
+ - Deployment Service & Pipeline (Design and initial implementation)
+ - Process Engine Clean ups and refactoring
 	- BPMN2 Extensions
 	- History Service
 	- Job Executor
