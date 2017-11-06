@@ -1,5 +1,6 @@
 Get in touch if you want to participate and define the future of the Activiti project. 
 For more information visit our [Original Roadmap](https://salaboy.com/2017/07/05/activiti-7-kick-off-roadmap/) and the following updates. We are currently working on what is described in this page. 
+[You can also check our overall project board here](https://github.com/Activiti/Activiti/projects/1)
 
 - [Update #4 (November 2017)](https://salaboy.com/2017/11/06/activiti-activiti-cloud-roadmap-update-61117/)
 - [Update #3 (October 2017)](https://salaboy.com/2017/10/02/activiti-7-roadmap-update-31017/)
@@ -45,7 +46,7 @@ For more information visit our [Original Roadmap](https://salaboy.com/2017/07/05
   - Kubernetes / Minikube
   - Docker Compose
 
-## Milestone #3 – October 2017 - In Progress
+## Milestone #3 – October 2017 - Ended
 - Refactor Activiti Cloud Services
 - Process Def & Instance Security model
 - Activiti Cloud Connectors
@@ -54,7 +55,7 @@ For more information visit our [Original Roadmap](https://salaboy.com/2017/07/05
 - Model Repository Service (Design and Initial Implementation)
 - Form Service (Initial discussions and planning)
 
-## Milestone #4 - November 2017 - In Progress-
+## Milestone #4 - November 2017 - In Progress -
 - *Runtime Bundle & Services Hardening*
 	- *Process Def & Instance Security model*
 	- *Contracts and Rest Docs*
