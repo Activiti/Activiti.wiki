@@ -58,7 +58,7 @@ For more information visit our [Original Roadmap](https://salaboy.com/2017/07/05
 ## Milestone #4 - November 2017 - In Progress -
 - Runtime Bundle & Services Hardening
 	- Process Def & Instance Security model
-	- Contracts and Rest Docs*
+	- Contracts and Rest Docs
 	- Feign Clients Examples and tutorials
 	- Tracing Integration
 - Activiti Cloud Connectors Examples
