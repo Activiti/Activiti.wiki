@@ -55,36 +55,44 @@ For more information visit our [Original Roadmap](https://salaboy.com/2017/07/05
 - Model Repository Service (Design and Initial Implementation)
 - Form Service (Initial discussions and planning)
 
-## Milestone #4 - November 2017 - In Progress -
+## Milestone #4 - November 2017 - Ended -
 - Runtime Bundle & Services Hardening
-	- Process Def & Instance Security model
-	- Contracts and Rest Docs
-	- Feign Clients Examples and tutorials
-	- Tracing Integration
+	- Process Def & Instance Security Policies model
+- Tracing & Monitoring integrations common to all our services
 - Activiti Cloud Connectors Examples
 - JHipster Integration and Examples
-- Application Context Service - (Design and Initial Implementation)
-	- Publish/Deploy/Group Runtime Bundle Service
-	- Case Management Constructs (Design and PoC)
-- Notification Service - Initial Implementation
-- Process Model Service - Initial Implementation
-- Form Runtime Service + Cloud Starter
+- Process Model Service - Initial Draft
 - Kubernetes & AWS deployments improvements
 
-## Milestone #5 - December 2017
-- Application Context Service
-	- Case Management Scenarios 
-- Form Model Service - Initial Implementation
-- Decision Model Service - Initial Implementation
-- New Decision Runtime (Design and Initial Implementation)
+## Milestone #5 - December 2017 - In Progress - 
+- Process Model Service - Initial Implementation to release
+- Project & Groups Service - Initial Implementation to release
+- Notification Service PoC 
+- Distributed Logging, Monitoring and Tracing
+- Process Runtime & Connectors Registry
+- Extended Tests for distributed deployments to a live environment (24/7)
+- Automated Release Tests - Initial approach
 - Back to Basics Examples
 
 ## Milestone #6 - January 2018
- - Polyglot MicroProcessEngine PoC
- - Deployment Service & Pipeline (Design and initial implementation)
- - Process Engine Clean ups and refactoring
+- Process Runtime APIs (Definition & Refactoring)
+- Process Runtime Service APIs (review and refactoring)
+- Notification Service initial implementation for release
+- Process Engine Clean ups and refactoring
 	- BPMN2 Extensions
 	- History Service
 	- Job Executor
 	- Timers
 	- Emails Service
+
+## Milestone #7 - February 2018
+- Application Service (Case Management Constructs)
+- Itsio.io Research and initial integration
+- Kubernetes Service Registry and Service Brokers review
+- Security & SSO review
+- JHipster Microservices Infrastructure Integration
+
+## Milestone #8 - March 2018
+- Decision Service initial draft implementation
+- Polyglot MicroProcessEngine PoC
+- Deployment Service & Pipeline (Design and initial implementation)
