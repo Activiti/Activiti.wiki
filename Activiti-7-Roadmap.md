@@ -93,9 +93,9 @@ For more information visit our [Original Roadmap](https://salaboy.com/2017/07/05
 - Security & SSO review
 - JHipster Microservices Infrastructure Integration
 
-##################################################
- Activiti & Activiti Cloud Beta Release Prep Work 
-##################################################
+
+**Note: Activiti & Activiti Cloud Beta Release Prep Work**
+
 
 ## Milestone #8 - March 2018
 - Decision Service initial draft implementation
