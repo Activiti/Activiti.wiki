@@ -1,7 +1,7 @@
 Get in touch if you want to participate and define the future of the Activiti project. 
 For more information visit our [Original Roadmap](https://salaboy.com/2017/07/05/activiti-7-kick-off-roadmap/) and the following updates. We are currently working on what is described in this page. 
 [You can also check our overall project board here](https://github.com/Activiti/Activiti/projects/1)
-- [Update #5 (December 2017)]()
+- [Update #5 (December 2017)](salaboy.com/2017/12/04/activiti-activiti-cloud-roadmap-update-4-12-17/)
 - [Update #4 (November 2017)](https://salaboy.com/2017/11/06/activiti-activiti-cloud-roadmap-update-61117/)
 - [Update #3 (October 2017)](https://salaboy.com/2017/10/02/activiti-7-roadmap-update-31017/)
 - [Update #2 (September 2017)](http://salaboy.com/2017/09/04/activity-7-roadmap-update-10917/)
@@ -32,7 +32,7 @@ For more information visit our [Original Roadmap](https://salaboy.com/2017/07/05
   - All Services can be deployed into Kubernetes
 - Cloud Examples
 
-## Milestone #2 – September 2017 – Ended
+## Milestone #2 – [September 2017 – Ended](https://salaboy.com/2017/09/29/activiti-activiti-cloud-7-ea201709-are-out/)
 - Domain API + HAL API + Runtime Bundle
 - Audit Service Mongo DB alternative
 - GraphQL review in progress
@@ -46,7 +46,7 @@ For more information visit our [Original Roadmap](https://salaboy.com/2017/07/05
   - Kubernetes / Minikube
   - Docker Compose
 
-## Milestone #3 – October 2017 - Ended
+## Milestone #3 – [October 2017 - Ended](https://salaboy.com/2017/11/03/activiti-activiti-cloud-7-ea201710-are-out/)
 - Refactor Activiti Cloud Services
 - Process Def & Instance Security model
 - Activiti Cloud Connectors
@@ -55,7 +55,7 @@ For more information visit our [Original Roadmap](https://salaboy.com/2017/07/05
 - Model Repository Service (Design and Initial Implementation)
 - Form Service (Initial discussions and planning)
 
-## Milestone #4 - November 2017 - Ended -
+## Milestone #4 - [November 2017 - Ended](https://salaboy.com/2017/12/04/activiti-activiti-cloud-7-201711-ea-are-out/)
 - Runtime Bundle & Services Hardening
 	- Process Def & Instance Security Policies model
 - Tracing & Monitoring integrations common to all our services
@@ -65,14 +65,15 @@ For more information visit our [Original Roadmap](https://salaboy.com/2017/07/05
 - Kubernetes & AWS deployments improvements
 
 ## Milestone #5 - December 2017 - In Progress - 
+- Extended Tests for distributed deployments to a live environment (24/7)
 - Process Model Service - Initial Implementation to release
 - Project & Groups Service - Initial Implementation to release
+- Elastic Search Query Service - Initial implementation to release
 - Notification Service PoC 
 - Distributed Logging, Monitoring and Tracing
+  - ELK Stack (or similar)
 - Process Runtime & Connectors Registry
-- Extended Tests for distributed deployments to a live environment (24/7)
 - Automated Release Tests - Initial approach
-- Back to Basics Examples
 
 ## Milestone #6 - January 2018
 - Process Runtime APIs (Definition & Refactoring)
