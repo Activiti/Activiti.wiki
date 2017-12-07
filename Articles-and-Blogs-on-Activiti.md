@@ -1,5 +1,6 @@
 **2017**
 * [Introduction to Activiti with Spring](http://www.baeldung.com/spring-activiti) at Baeldung
+* [Activiti Kickstart App and Activiti Rest App](http://www.baeldung.com/activiti-kickstart-and-rest-apps) at Baeldung
 * [A Guide to Activiti with Java](http://www.baeldung.com/java-activiti) at Baeldung
 * [Cloud Native Java]( http://shop.oreilly.com/product/0636920038252.do) by Josh Long - not an Activiti book but Activiti features prominently - see his [Activiti examples](https://github.com/cloud-native-java/integration/tree/69a5bd1726ce9f56662ea11b4f3873b3d1ee3cbe/activiti-integration)
 * [How to implement Activiti REST API with Spring Boot Example](http://javasampleapproach.com/java-integration/activiti-rest-api-spring-boot-example) at JavaSampleApproach
