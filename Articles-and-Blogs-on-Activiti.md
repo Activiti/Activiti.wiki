@@ -11,6 +11,8 @@
 
 **2016**
 * [Orchestrating Work with Activiti and Spring Integration](https://spring.io/blog/2016/02/07/orchestrating-work-with-activiti-and-spring-integration), by Josh Long
+* [Activiti Enterprise Developer Series - Service Tasks - Spring Bean Java Delegates](https://community.alfresco.com/community/bpm/blog/2016/11/15/activiti-enterprise-developer-series-service-tasks-spring-bean-java-delegates), by Martin Bergljung - series about enterprise version but much is applicable to v6 Kickstart
+* [Activiti Enterprise Developer Series - Process and Task Listeners](https://community.alfresco.com/community/bpm/blog/2016/11/16/activiti-enterprise-developer-series-process-and-task-listeners), by Martin Bergljung
 
 **2015**
 * [Getting Started with Activiti and Spring Boot](https://spring.io/blog/2015/03/08/getting-started-with-activiti-and-spring-boot), by Joram Barrez
