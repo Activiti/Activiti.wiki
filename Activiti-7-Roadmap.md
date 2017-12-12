@@ -1,6 +1,7 @@
 Get in touch if you want to participate and define the future of the Activiti project. 
 For more information visit our [Original Roadmap](https://salaboy.com/2017/07/05/activiti-7-kick-off-roadmap/) and the following updates. We are currently working on what is described in this page. 
 We also recommend you to check our GitBook for [Activiti & Activiti Cloud](https://activiti.gitbooks.io/activiti-7-developers-guide/content/getting-started.html)
+
 [You can also check our overall project board here](https://github.com/Activiti/Activiti/projects/1)
 - [Update #5 (December 2017)](salaboy.com/2017/12/04/activiti-activiti-cloud-roadmap-update-4-12-17/)
 - [Update #4 (November 2017)](https://salaboy.com/2017/11/06/activiti-activiti-cloud-roadmap-update-61117/)
