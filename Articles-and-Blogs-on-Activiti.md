@@ -7,6 +7,7 @@
 * [Cloud Native Java]( http://shop.oreilly.com/product/0636920038252.do) by Josh Long - not an Activiti book but Activiti features prominently - see his [Activiti examples](https://github.com/cloud-native-java/integration/tree/69a5bd1726ce9f56662ea11b4f3873b3d1ee3cbe/activiti-integration)
 * [How to implement Activiti REST API with Spring Boot Example](http://javasampleapproach.com/java-integration/activiti-rest-api-spring-boot-example) at JavaSampleApproach
 * [How to start Activiti + Spring JPA with Spring Boot](http://javasampleapproach.com/spring-framework/spring-boot/start-activiti-spring-jpa-spring-boot) at JavaSampleApproach
+* [How to create Activiti Parallel Tasks with Spring JPA + Spring Boot Example](http://javasampleapproach.com/java-integration/activiti-parallel-tasks-jpa-with-spring-boot-example) at JavaSampleApproach
 * [Integrate Activiti BPM with Spring](http://www.canchito-dev.com/public/blog/2017/04/30/integrate-activiti-bpm-with-spring/) by José Carlos Mendoza Prego
 
 **2016**
