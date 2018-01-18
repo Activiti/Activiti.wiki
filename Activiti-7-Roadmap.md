@@ -92,7 +92,7 @@ We also recommend you to check our GitBook for [Activiti & Activiti Cloud](https
 - Application Service (Case Management Constructs)
 - Itsio.io Research and initial integration
 - Kubernetes Service Registry and Service Brokers review
-- Security & SSO review
+- Security & SSO review (review Apache Shiro Wildcard Permission)
 - JHipster Microservices Infrastructure Integration
 
 
