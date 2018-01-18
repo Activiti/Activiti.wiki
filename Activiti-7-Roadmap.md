@@ -91,6 +91,7 @@ We also recommend you to check our GitBook for [Activiti & Activiti Cloud](https
 ## Milestone #7 - February 2018
 - Application Service (Case Management Constructs)
 - Itsio.io Research and initial integration
+- New Application Gateway (support Eureka, Spring Cloud, WebSockets)
 - Kubernetes Service Registry and Service Brokers review
 - Security & SSO review (review Apache Shiro Wildcard Permission)
 - JHipster Microservices Infrastructure Integration
