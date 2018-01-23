@@ -78,29 +78,32 @@ We also recommend you to check our GitBook for [Activiti & Activiti Cloud](https
 - Automated Release Tests - Initial approach
 
 ## Milestone #6 - January 2018
-- Process Runtime APIs (Definition & Refactoring)
 - Process Runtime Service APIs (review and refactoring)
 - Notification Service initial implementation for release
-- Process Engine Clean ups and refactoring
-	- BPMN2 Extensions
-	- History Service
-	- Job Executor
-	- Timers
-	- Emails Service
+- Improved Activiti Cloud Connectors Starter
+
 
 ## Milestone #7 - February 2018
-- Application Service (Case Management Constructs)
+- Process Runtime APIs (Definition & Refactoring)
+  - Process Engine Clean ups and refactoring
+    - BPMN2 Extensions
+    - History Service
+    - Job Executor
+    - Timers
+    - Emails Service
+- Application Service + Application Runtime
 - Itsio.io Research and initial integration
 - New Application Gateway (support Eureka, Spring Cloud, WebSockets)
 - Kubernetes Service Registry and Service Brokers review
 - Security & SSO review (review Apache Shiro Wildcard Permission)
-- JHipster Microservices Infrastructure Integration
 
+## Milestone #8 - March 2018
+- Application Service (Add Case Management Constructs)
+- Deployment Service & Pipeline (Design and initial implementation)
+- JHipster Microservices Infrastructure Integration
 
 **Note: Activiti & Activiti Cloud Beta Release Prep Work**
 
-
-## Milestone #8 - March 2018
+## Milestone #9 - April 2018
 - Decision Service initial draft implementation
 - Polyglot MicroProcessEngine PoC
-- Deployment Service & Pipeline (Design and initial implementation)
