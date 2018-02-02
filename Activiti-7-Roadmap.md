@@ -3,6 +3,7 @@ For more information visit our [Original Roadmap](https://salaboy.com/2017/07/05
 We also recommend you to check our GitBook for [Activiti & Activiti Cloud](https://activiti.gitbooks.io/activiti-7-developers-guide/content/getting-started.html)
 
 [You can also check our overall project board here](https://github.com/Activiti/Activiti/projects/1)
+- [Update #6 (January 2018)](salaboy.com/)
 - [Update #5 (December 2017)](salaboy.com/2017/12/04/activiti-activiti-cloud-roadmap-update-4-12-17/)
 - [Update #4 (November 2017)](https://salaboy.com/2017/11/06/activiti-activiti-cloud-roadmap-update-61117/)
 - [Update #3 (October 2017)](https://salaboy.com/2017/10/02/activiti-7-roadmap-update-31017/)
@@ -77,13 +78,14 @@ We also recommend you to check our GitBook for [Activiti & Activiti Cloud](https
 - Process Runtime & Connectors Registry
 - Automated Release Tests - Initial approach
 
-## Milestone #6 - January 2018 - In Progress - 
+## Milestone #6 - January 2018 - Ended - 
 - Process Runtime Service APIs (review and refactoring)
 - Notification Service initial implementation for release
 - Improved Activiti Cloud Connectors Starter
+- Kubernetes ConfigMaps Research
 
 
-## Milestone #7 - February 2018
+## Milestone #7 - February 2018 - In Progress - 
 - Process Runtime APIs (Definition & Refactoring)
   - Process Engine Clean ups and refactoring
     - BPMN2 Extensions
