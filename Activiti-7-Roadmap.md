@@ -79,33 +79,37 @@ We also recommend you to check our GitBook for [Activiti & Activiti Cloud](https
 - Automated Release Tests - Initial approach
 
 ## [Milestone #6](https://github.com/Activiti/Activiti/milestone/7) - January 2018 - Ended - 
-- Process Runtime Service APIs (review and refactoring)
-- Notification Service initial implementation for release
+- Process Runtime Service APIs (review)
+- Notification Service inside Query module using GraphQL
 - Improved Activiti Cloud Connectors Starter
 - Kubernetes ConfigMaps Research
+- Improved Deployment Descriptors for Kubernetes
+  - Tests in AWS environments using our Helm Charts
+  - Tests in PKS Pivotal Early Access Environment
+- Initial Draft for Activiti Cloud Acceptance Tests for Microservices
 
 
 ## Milestone #7 - February 2018 - In Progress - 
-- Process Runtime APIs (Definition & Refactoring)
-  - Process Engine Clean ups and refactoring
-    - BPMN2 Extensions
-    - History Service
-    - Job Executor
-    - Timers
-    - Emails Service
-- Application Service + Application Runtime
+- Process Runtime APIs (initial draft proposal)
+- Application Service + Application Runtime (Deployment to Kubernetes)
+- Process Model / Configurations / Groups and Projects Services improvements for UI
+  - Release Project mechanism
 - Itsio.io Research and initial integration
 - New Application Gateway (support Eureka, Spring Cloud, WebSockets)
 - Kubernetes Service Registry and Service Brokers review
-- Security & SSO review (review Apache Shiro Wildcard Permission)
+
 
 ## Milestone #8 - March 2018
-- Application Service (Add Case Management Constructs)
+- Application Service (second iteration)
 - Deployment Service & Pipeline (Design and initial implementation)
-- JHipster Microservices Infrastructure Integration
-
+- Security & SSO review (review Apache Shiro Wildcard Permission)
 **Note: Activiti & Activiti Cloud Beta Release Prep Work**
 
 ## Milestone #9 - April 2018
 - Decision Service initial draft implementation
-- Polyglot MicroProcessEngine PoC
+- Polyglot MicroProcessRuntime PoC
+- JHipster Microservices Infrastructure Integration (based on Spring Boot 2)
+
+## Milestone #10 - May 2018
+- Forms integrations
+- Pipelines Support for deployments
