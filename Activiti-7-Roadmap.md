@@ -95,7 +95,6 @@ We also recommend you to check our GitBook for [Activiti & Activiti Cloud](https
 - Process Model / Configurations / Groups and Projects Services improvements for UI
   - Release Project mechanism
 - Itsio.io Research and initial integration
-- New Application Gateway (support Eureka, Spring Cloud, WebSockets)
 - Kubernetes Service Registry and Service Brokers review
 
 
@@ -103,13 +102,16 @@ We also recommend you to check our GitBook for [Activiti & Activiti Cloud](https
 - Application Service (second iteration)
 - Deployment Service & Pipeline (Design and initial implementation)
 - Security & SSO review (review Apache Shiro Wildcard Permission)
+- New Application Gateway (support Eureka, Spring Cloud, WebSockets)
+
 **Note: Activiti & Activiti Cloud Beta Release Prep Work**
 
 ## Milestone #9 - April 2018
-- Decision Service initial draft implementation
+- BluePrint Trending Topics Campaigns User Interface and Dashboards
 - Polyglot MicroProcessRuntime PoC
 - JHipster Microservices Infrastructure Integration (based on Spring Boot 2)
 
 ## Milestone #10 - May 2018
+- Decision Service initial draft implementation
 - Forms integrations
 - Pipelines Support for deployments
