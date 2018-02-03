@@ -67,7 +67,7 @@ We also recommend you to check our GitBook for [Activiti & Activiti Cloud](https
 - Process Model Service - Initial Draft
 - Kubernetes & AWS deployments improvements
 
-## Milestone #5 - December 2017 - Ended
+## [Milestone #6](https://github.com/Activiti/Activiti/milestone/6) - December 2017 - Ended
 - Extended Tests for distributed deployments to a live environment (24/7)
 - Process Model Service - Initial Implementation to release
 - Project & Groups Service - Initial Implementation to release
@@ -78,7 +78,7 @@ We also recommend you to check our GitBook for [Activiti & Activiti Cloud](https
 - Process Runtime & Connectors Registry
 - Automated Release Tests - Initial approach
 
-## Milestone #6 - January 2018 - Ended - 
+## [Milestone #6](https://github.com/Activiti/Activiti/milestone/7) - January 2018 - Ended - 
 - Process Runtime Service APIs (review and refactoring)
 - Notification Service initial implementation for release
 - Improved Activiti Cloud Connectors Starter
