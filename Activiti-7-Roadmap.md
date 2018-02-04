@@ -3,11 +3,11 @@ For more information visit our [Original Roadmap](https://salaboy.com/2017/07/05
 We also recommend you to check our GitBook for [Activiti & Activiti Cloud](https://activiti.gitbooks.io/activiti-7-developers-guide/content/getting-started.html)
 
 [You can also check our overall project board here](https://github.com/Activiti/Activiti/projects/1)
-- [Update #6 (January 2018)](salaboy.com/)
-- [Update #5 (December 2017)](salaboy.com/2017/12/04/activiti-activiti-cloud-roadmap-update-4-12-17/)
+- [Update #6 (January 2018)](https://salaboy.com/)
+- [Update #5 (December 2017)](https://salaboy.com/2017/12/04/activiti-activiti-cloud-roadmap-update-4-12-17/)
 - [Update #4 (November 2017)](https://salaboy.com/2017/11/06/activiti-activiti-cloud-roadmap-update-61117/)
 - [Update #3 (October 2017)](https://salaboy.com/2017/10/02/activiti-7-roadmap-update-31017/)
-- [Update #2 (September 2017)](http://salaboy.com/2017/09/04/activity-7-roadmap-update-10917/)
+- [Update #2 (September 2017)](https://salaboy.com/2017/09/04/activity-7-roadmap-update-10917/)
 - [Update #1 (August 2017)](https://salaboy.com/2017/08/01/activiti-7-roadmap-update-1817/)
 
 ## Milestone #0 – July 2017 – Ended
@@ -115,3 +115,6 @@ We also recommend you to check our GitBook for [Activiti & Activiti Cloud](https
 - Decision Service initial draft implementation
 - Forms integrations
 - Pipelines Support for deployments
+
+## Milestone #11 - June 2018
+**Note: Activiti & Activiti Cloud Final Release Prep Work**
