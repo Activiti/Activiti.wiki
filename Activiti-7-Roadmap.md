@@ -49,8 +49,7 @@ We also recommend you to check our GitBook for [Activiti & Activiti Cloud](https
   - Kubernetes / Minikube
   - Docker Compose
 
-## [Milestone #3](https://github.com/Activiti/Activiti/milestone/4) – [October 2017](https://salaboy.com/2017/11/03/activiti-activiti-cloud-7-ea201710-are-out/)
- - Ended
+## [Milestone #3](https://github.com/Activiti/Activiti/milestone/4) – [October 2017](https://salaboy.com/2017/11/03/activiti-activiti-cloud-7-ea201710-are-out/) - Ended
 - Refactor Activiti Cloud Services
 - Process Def & Instance Security model
 - Activiti Cloud Connectors
@@ -68,7 +67,7 @@ We also recommend you to check our GitBook for [Activiti & Activiti Cloud](https
 - Process Model Service - Initial Draft
 - Kubernetes & AWS deployments improvements
 
-## [Milestone #5](https://github.com/Activiti/Activiti/milestone/6) - December 2017 - Ended
+## [Milestone #5](https://github.com/Activiti/Activiti/milestone/6) - [December 2017](https://community.alfresco.com/community/bpm/blog/2018/01/09/activiti-activiti-cloud-7-201712-ea-are-out) - Ended
 - Extended Tests for distributed deployments to a live environment (24/7)
 - Process Model Service - Initial Implementation to release
 - Project & Groups Service - Initial Implementation to release
