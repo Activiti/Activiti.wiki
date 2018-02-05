@@ -78,7 +78,7 @@ We also recommend you to check our GitBook for [Activiti & Activiti Cloud](https
 - Process Runtime & Connectors Registry
 - Automated Release Tests - Initial approach
 
-## [Milestone #6](https://github.com/Activiti/Activiti/milestone/7) - [January 2018](https://salaboy.com/2018/02/05/activiti-activiti-cloud-roadmap-update-5-2-18/) - Ended - 
+## [Milestone #6](https://github.com/Activiti/Activiti/milestone/7) - [January 2018](https://salaboy.com/2018/02/05/activiti-activiti-cloud-roadmap-update-5-2-18/) - Ended 
 - Process Runtime Service APIs (review and proposal)
 - Notification Service initial implementation for release
   - Query Module now use GraphQL to provide faster and better options for data retrieval
