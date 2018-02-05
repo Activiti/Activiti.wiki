@@ -79,30 +79,36 @@ We also recommend you to check our GitBook for [Activiti & Activiti Cloud](https
 - Automated Release Tests - Initial approach
 
 ## [Milestone #6](https://github.com/Activiti/Activiti/milestone/7) - January 2018 - Ended - 
-- Process Runtime Service APIs (review)
-- Notification Service inside Query module using GraphQL
+- Process Runtime Service APIs (review and proposal)
+- Notification Service initial implementation for release
+  - Query Module now use GraphQL to provide faster and better options for data retrieval
 - Improved Activiti Cloud Connectors Starter
+  - Connectors now use dynamic binding to improve traceability
 - Kubernetes ConfigMaps Research
 - Improved Deployment Descriptors for Kubernetes
   - Tests in AWS environments using our Helm Charts
   - Tests in PKS Pivotal Early Access Environment
-- Initial Draft for Activiti Cloud Acceptance Tests for Microservices
+  - Shared Helm Charts with the Alfresco Platform Services for core infrastructure
 
 
 ## Milestone #7 - February 2018 - In Progress - 
-- Process Runtime APIs (initial draft proposal)
-- Application Service + Application Runtime (Deployment to Kubernetes)
-- Process Model / Configurations / Groups and Projects Services improvements for UI
-  - Release Project mechanism
+- Process Runtime APIs (proposal and initial draft )
+  - Process Engine Clean ups and refactoring
+  - Cloud BPMN Throw/Catch Signals
+- Application Service (proposal and initial draft)
+  - Definition
+  - Lifecycle Management
+- Process Modelling Services next iteration
 - Itsio.io Research and initial integration
-- Kubernetes Service Registry and Service Brokers review
+- New Application Gateway research (support Eureka, Spring Cloud, WebSockets)
+- Kubernetes Service Registry and Service Brokers/Catalogs review
 
 
 ## Milestone #8 - March 2018
-- Application Service (second iteration)
+- Security & SSO review (review Apache Shiro Wildcard Permissions)
+- Application Service (Add Case Management Constructs)
 - Deployment Service & Pipeline (Design and initial implementation)
-- Security & SSO review (review Apache Shiro Wildcard Permission)
-- New Application Gateway (support Eureka, Spring Cloud, WebSockets)
+- JHipster Microservices Infrastructure Integration
 
 **Note: Activiti & Activiti Cloud Beta Release Prep Work**
 
