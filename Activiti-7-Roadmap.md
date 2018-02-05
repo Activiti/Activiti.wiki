@@ -35,7 +35,7 @@ We also recommend you to check our GitBook for [Activiti & Activiti Cloud](https
   - All Services can be deployed into Kubernetes
 - Cloud Examples
 
-## Milestone #2 – [September 2017 – Ended](https://salaboy.com/2017/09/29/activiti-activiti-cloud-7-ea201709-are-out/)
+## [Milestone #2](https://github.com/Activiti/Activiti/milestone/3) – [September 2017](https://salaboy.com/2017/09/29/activiti-activiti-cloud-7-ea201709-are-out/) – Ended
 - Domain API + HAL API + Runtime Bundle
 - Audit Service Mongo DB alternative
 - GraphQL review in progress
@@ -49,7 +49,8 @@ We also recommend you to check our GitBook for [Activiti & Activiti Cloud](https
   - Kubernetes / Minikube
   - Docker Compose
 
-## Milestone #3 – [October 2017 - Ended](https://salaboy.com/2017/11/03/activiti-activiti-cloud-7-ea201710-are-out/)
+## [Milestone #3](https://github.com/Activiti/Activiti/milestone/4) – [October 2017](https://salaboy.com/2017/11/03/activiti-activiti-cloud-7-ea201710-are-out/)
+ - Ended
 - Refactor Activiti Cloud Services
 - Process Def & Instance Security model
 - Activiti Cloud Connectors
@@ -58,7 +59,7 @@ We also recommend you to check our GitBook for [Activiti & Activiti Cloud](https
 - Model Repository Service (Design and Initial Implementation)
 - Form Service (Initial discussions and planning)
 
-## Milestone #4 - [November 2017 - Ended](https://salaboy.com/2017/12/04/activiti-activiti-cloud-7-201711-ea-are-out/)
+## [Milestone #4](https://github.com/Activiti/Activiti/milestone/5) - [November 2017](https://salaboy.com/2017/12/04/activiti-activiti-cloud-7-201711-ea-are-out/) - Ended
 - Runtime Bundle & Services Hardening
 	- Process Def & Instance Security Policies model
 - Tracing & Monitoring integrations common to all our services
@@ -78,7 +79,7 @@ We also recommend you to check our GitBook for [Activiti & Activiti Cloud](https
 - Process Runtime & Connectors Registry
 - Automated Release Tests - Initial approach
 
-## [Milestone #6](https://github.com/Activiti/Activiti/milestone/7) - January 2018 - Ended - 
+## [Milestone #6](https://github.com/Activiti/Activiti/milestone/7) - [January 2018](https://salaboy.com/2018/02/05/activiti-activiti-cloud-roadmap-update-5-2-18/) - Ended - 
 - Process Runtime Service APIs (review and proposal)
 - Notification Service initial implementation for release
   - Query Module now use GraphQL to provide faster and better options for data retrieval
@@ -91,7 +92,7 @@ We also recommend you to check our GitBook for [Activiti & Activiti Cloud](https
   - Shared Helm Charts with the Alfresco Platform Services for core infrastructure
 
 
-## Milestone #7 - February 2018 - In Progress - 
+## [Milestone #7](https://github.com/Activiti/Activiti/milestone/8) - February 2018 - In Progress - 
 - Process Runtime APIs (proposal and initial draft )
   - Process Engine Clean ups and refactoring
   - Cloud BPMN Throw/Catch Signals
