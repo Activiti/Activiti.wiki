@@ -99,7 +99,7 @@ We also recommend you to check our GitBook for [Activiti & Activiti Cloud](https
   - Definition
   - Lifecycle Management
 - Process Modelling Services next iteration
-- Itsio.io Research and initial integration
+- [Istio.io](http://istio.io) Research and initial integration
 - New Application Gateway research (support Eureka, Spring Cloud, WebSockets)
 - Kubernetes Service Registry and Service Brokers/Catalogs review
 
