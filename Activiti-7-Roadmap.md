@@ -95,20 +95,19 @@ We also recommend you to check our GitBook for [Activiti & Activiti Cloud](https
 - Process Runtime APIs (proposal and initial draft )
   - Process Engine Clean ups and refactoring
   - Cloud BPMN Throw/Catch Signals
-- Application Service (proposal and initial draft)
-  - Definition
-  - Lifecycle Management
 - Process Modelling Services next iteration
-- [Istio.io](http://istio.io) Research and initial integration
 - New Application Gateway research (support Eureka, Spring Cloud, WebSockets)
-- Kubernetes Service Registry and Service Brokers/Catalogs review
-
+- Kubernetes Service Registry, Kubernetes Discovery Client and ConfigMaps
 
 ## Milestone #8 - March 2018
 - Security & SSO review (review Apache Shiro Wildcard Permissions)
-- Application Service (Add Case Management Constructs)
+- Application Service 
 - Deployment Service & Pipeline (Design and initial implementation)
 - JHipster Microservices Infrastructure Integration
+- [Istio.io](http://istio.io) Research and initial integration
+- Application Service (proposal and initial draft)
+  - Definition
+- Kubernetes Service Brokers/Catalogs review
 
 **Note: Activiti & Activiti Cloud Beta Release Prep Work**
 
