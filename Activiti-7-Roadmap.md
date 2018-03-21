@@ -91,7 +91,7 @@ We also recommend you to check our GitBook for [Activiti & Activiti Cloud](https
   - Shared Helm Charts with the Alfresco Platform Services for core infrastructure
 
 
-## [Milestone #7](https://github.com/Activiti/Activiti/milestone/8) - February 2018 - In Progress - 
+## [Milestone #7](https://github.com/Activiti/Activiti/milestone/8) - February 2018 - Ended - 
 - Process Runtime APIs (proposal and initial draft )
   - Process Engine Clean ups and refactoring
   - Cloud BPMN Throw/Catch Signals
@@ -99,27 +99,30 @@ We also recommend you to check our GitBook for [Activiti & Activiti Cloud](https
 - New Application Gateway research (support Eureka, Spring Cloud, WebSockets)
 - Kubernetes Service Registry, Kubernetes Discovery Client and ConfigMaps
 
-## Milestone #8 - March 2018
-- Security & SSO review (review Apache Shiro Wildcard Permissions)
-- Application Service 
-- Deployment Service & Pipeline (Design and initial implementation)
-- JHipster Microservices Infrastructure Integration
-- [Istio.io](http://istio.io) Research and initial integration
+## Beta1 - March/April 2018
+
+- Cloud Native BPMN Signal and Message Behaviours
+- New Process Runtime Java APIs
 - Application Service (proposal and initial draft)
   - Definition
+- [Istio.io](http://istio.io) Research and initial integration
 - Kubernetes Service Brokers/Catalogs review
+- BluePrint improvements to use query & audit
 
 **Note: Activiti & Activiti Cloud Beta Release Prep Work**
 
-## Milestone #9 - April 2018
-- BluePrint Trending Topics Campaigns User Interface and Dashboards
+## Beta2 - May 2018
+- JHipster Microservices Infrastructure Integration
 - Polyglot MicroProcessRuntime PoC
 - JHipster Microservices Infrastructure Integration (based on Spring Boot 2)
 
-## Milestone #10 - May 2018
+## Final  - June/July 2018
+- BluePrint Trending Topics Campaigns User Interface and Dashboards
+- Security & SSO review (review Apache Shiro Wildcard Permissions)
+
+**Note: Activiti & Activiti Cloud Final Release Prep Work**
+
+## Next - After August 2018
 - Decision Service initial draft implementation
 - Forms integrations
 - Pipelines Support for deployments
-
-## Milestone #11 - June 2018
-**Note: Activiti & Activiti Cloud Final Release Prep Work**
