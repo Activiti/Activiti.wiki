@@ -92,33 +92,39 @@ We also recommend you to check our GitBook for [Activiti & Activiti Cloud](https
 
 
 ## [Milestone #7](https://github.com/Activiti/Activiti/milestone/8) - February 2018 - Ended - 
-- Process Runtime APIs (proposal and initial draft )
-  - Process Engine Clean ups and refactoring
-  - Cloud BPMN Throw/Catch Signals
+- Digital Business Platform API Alignment (new module introduced) 
 - Process Modelling Services next iteration
-- New Application Gateway research (support Eureka, Spring Cloud, WebSockets)
+  - Process Modelling Validation Endpoint for BPMN models
+- Process Definition based security alignment in Runtime Bundle and Query
 - Kubernetes Service Registry, Kubernetes Discovery Client and ConfigMaps
+- Large POM refactorings required to improve project maintenance and dependency management
+- Activiti Scripts for speeding up the release process
+- Cloud Native BPMN Signal and Message Behaviours (initial draft/still under develop)
+- Web Socket for GraphQL subscriptions and integration with Gateway and Keycloak (still under develop)
+- Hardened our Acceptance Tests for Runtime and Modeling Services
+- Introduced a draft for our Performance Tests suite
+- Introduced Angular/ADF Demo UI Draft
 
 ## Beta1 - March/April 2018
-
+- Process Definition based security alignment in Audit
 - Cloud Native BPMN Signal and Message Behaviours
 - New Process Runtime Java APIs
 - Application Service (proposal and initial draft)
   - Definition
-- [Istio.io](http://istio.io) Research and initial integration
 - Kubernetes Service Brokers/Catalogs review
 - BluePrint improvements to use query & audit
-
 **Note: Activiti & Activiti Cloud Beta Release Prep Work**
 
 ## Beta2 - May 2018
+- Application Service (second iteration)
+- [Istio.io](http://istio.io) Research and initial integration
+- Refinements and consistency improvements
 - JHipster Microservices Infrastructure Integration
-- Polyglot MicroProcessRuntime PoC
-- JHipster Microservices Infrastructure Integration (based on Spring Boot 2)
 
 ## Final  - June/July 2018
 - BluePrint Trending Topics Campaigns User Interface and Dashboards
 - Security & SSO review (review Apache Shiro Wildcard Permissions)
+- Polyglot MicroProcessRuntime PoC Draft
 
 **Note: Activiti & Activiti Cloud Final Release Prep Work**
 
