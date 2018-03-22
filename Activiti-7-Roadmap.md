@@ -3,6 +3,7 @@ For more information visit our [Original Roadmap](https://salaboy.com/2017/07/05
 We also recommend you to check our GitBook for [Activiti & Activiti Cloud](https://activiti.gitbooks.io/activiti-7-developers-guide/content/getting-started.html)
 
 [You can also check our overall project board here](https://github.com/Activiti/Activiti/projects/1)
+- [Update #7 (March 2018)](salaboy.com/2018/03/22/activiti-activiti-cloud-roadmap-update-22-3-18/)
 - [Update #6 (January 2018)](https://salaboy.com/2018/02/05/activiti-activiti-cloud-roadmap-update-5-2-18/)
 - [Update #5 (December 2017)](https://salaboy.com/2017/12/04/activiti-activiti-cloud-roadmap-update-4-12-17/)
 - [Update #4 (November 2017)](https://salaboy.com/2017/11/06/activiti-activiti-cloud-roadmap-update-61117/)
@@ -91,7 +92,7 @@ We also recommend you to check our GitBook for [Activiti & Activiti Cloud](https
   - Shared Helm Charts with the Alfresco Platform Services for core infrastructure
 
 
-## [Milestone #7](https://github.com/Activiti/Activiti/milestone/8) - February 2018 - Ended - 
+## [Milestone #7](https://github.com/Activiti/Activiti/milestone/8) - [February/March 2018](salaboy.com/2018/03/22/activiti-activiti-cloud-roadmap-update-22-3-18/) - Ended - 
 - Digital Business Platform API Alignment (new module introduced) 
 - Process Modelling Services next iteration
   - Process Modelling Validation Endpoint for BPMN models
@@ -105,7 +106,7 @@ We also recommend you to check our GitBook for [Activiti & Activiti Cloud](https
 - Introduced a draft for our Performance Tests suite
 - Introduced Angular/ADF Demo UI Draft
 
-## Beta1 - March/April 2018
+## [Beta1](https://github.com/Activiti/Activiti/milestone/9) - March/April 2018 - In Progress
 - Process Definition based security alignment in Audit
 - Cloud Native BPMN Signal and Message Behaviours
 - New Process Runtime Java APIs
@@ -116,7 +117,7 @@ We also recommend you to check our GitBook for [Activiti & Activiti Cloud](https
 - Keycloak upgrade -> https://github.com/keycloak/keycloak/pull/4976#issuecomment-375210355
 **Note: Activiti & Activiti Cloud Beta Release Prep Work**
 
-## Beta2 - May 2018
+## [Beta2](https://github.com/Activiti/Activiti/milestone/10) - May 2018
 - Application Service (second iteration)
 - [Istio.io](http://istio.io) Research and initial integration
 - Refinements and consistency improvements
@@ -127,9 +128,10 @@ We also recommend you to check our GitBook for [Activiti & Activiti Cloud](https
 - Security & SSO review (review Apache Shiro Wildcard Permissions)
 - Polyglot MicroProcessRuntime PoC Draft
 
-**Note: Activiti & Activiti Cloud Final Release Prep Work**
-
 ## Next - After August 2018
 - Decision Service initial draft implementation
 - Forms integrations
 - Pipelines Support for deployments
+- Independent Task Service
+- Collaboration Services
+- BluePrint for HealthCare, Finance, Games
