@@ -115,7 +115,7 @@ We also recommend you to check our GitBook for [Activiti & Activiti Cloud](https
 - Kubernetes Service Brokers/Catalogs review
 - BluePrint improvements to use query & audit
 - Keycloak upgrade -> https://github.com/keycloak/keycloak/pull/4976#issuecomment-375210355
-**Note: Activiti & Activiti Cloud Beta Release Prep Work**
+
 
 ## [Beta2](https://github.com/Activiti/Activiti/milestone/10) - May 2018
 - Application Service (second iteration)
