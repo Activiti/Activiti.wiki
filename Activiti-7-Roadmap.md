@@ -125,13 +125,14 @@ We also recommend you to check our GitBook for [Activiti & Activiti Cloud](https
 - Kubernetes Service Brokers/Catalogs review
 - Keycloak upgrade -> https://github.com/keycloak/keycloak/pull/4976#issuecomment-375210355
 
-## Final  - June/July 2018
+## Final - July 2018
 - BluePrint Trending Topics Campaigns User Interface and Dashboards
 - Security & SSO review (review Apache Shiro Wildcard Permissions)
 - JHipster integration review and articles
 
-## Next - After August 2018
+## Next - After August 2018 / Activiti Cloud 2
 - Decision Service initial draft implementation
+- Kubernetes Native Integrations
 - Forms integrations
 - Independent Task Service
 - Collaboration Services
