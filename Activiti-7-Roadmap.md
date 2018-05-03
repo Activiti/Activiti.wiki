@@ -3,6 +3,7 @@ For more information visit our [Original Roadmap](https://salaboy.com/2017/07/05
 We also recommend you to check our GitBook for [Activiti & Activiti Cloud](https://activiti.gitbooks.io/activiti-7-developers-guide/content/getting-started.html)
 
 [You can also check our overall project board here](https://github.com/Activiti/Activiti/projects/1)
+- [Update #8 (May 2018)](http://salaboy.com/2018/05/03/4280)
 - [Update #7 (March 2018)](salaboy.com/2018/03/22/activiti-activiti-cloud-roadmap-update-22-3-18/)
 - [Update #6 (January 2018)](https://salaboy.com/2018/02/05/activiti-activiti-cloud-roadmap-update-5-2-18/)
 - [Update #5 (December 2017)](https://salaboy.com/2017/12/04/activiti-activiti-cloud-roadmap-update-4-12-17/)
@@ -106,32 +107,33 @@ We also recommend you to check our GitBook for [Activiti & Activiti Cloud](https
 - Introduced a draft for our Performance Tests suite
 - Introduced Angular/ADF Demo UI Draft
 
-## [Beta1](https://github.com/Activiti/Activiti/milestone/9) - March/April 2018 - In Progress
-- Process Definition based security alignment in Audit
+## [Beta1](https://github.com/Activiti/Activiti/milestone/9) - April/May 2018 - In Progress
+- Process Definition based security unification
 - Cloud Native BPMN Signal and Message Behaviours
-- New Process Runtime Java APIs
-- Application Service (proposal and initial draft)
-  - Definition
-- Kubernetes Service Brokers/Catalogs review
-- BluePrint improvements to use query & audit
-- Keycloak upgrade -> https://github.com/keycloak/keycloak/pull/4976#issuecomment-375210355
-
-
-## [Beta2](https://github.com/Activiti/Activiti/milestone/10) - May 2018
-- Application Service (second iteration)
-- [Istio.io](http://istio.io) Research and initial integration
+- New Process & Task Runtime Java APIs
+- Application Service
 - Refinements and consistency improvements
+- BluePrint repository split improvements to use query & audit
+- Notifications PoC with GraphQL integration at the gateway layer
+- Jenkins X (jenkinsx.io) support and alignment
+
+
+## [Beta2](https://github.com/Activiti/Activiti/milestone/10) - June 2018
+- Istio.io Research and initial integration
+- Spring Community Articles
 - JHipster Microservices Infrastructure Integration
+- Kubernetes Service Brokers/Catalogs review
+- Keycloak upgrade -> https://github.com/keycloak/keycloak/pull/4976#issuecomment-375210355
 
 ## Final  - June/July 2018
 - BluePrint Trending Topics Campaigns User Interface and Dashboards
 - Security & SSO review (review Apache Shiro Wildcard Permissions)
-- Polyglot MicroProcessRuntime PoC Draft
+- JHipster integration review and articles
 
 ## Next - After August 2018
 - Decision Service initial draft implementation
 - Forms integrations
-- Pipelines Support for deployments
 - Independent Task Service
 - Collaboration Services
+- AI integration at platform level based on different cloud providers
 - BluePrint for HealthCare, Finance, Games
