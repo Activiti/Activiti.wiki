@@ -93,7 +93,7 @@ We also recommend you to check our GitBook for [Activiti & Activiti Cloud](https
   - Shared Helm Charts with the Alfresco Platform Services for core infrastructure
 
 
-## [Milestone #7](https://github.com/Activiti/Activiti/milestone/8) - [February/March 2018](salaboy.com/2018/03/22/activiti-activiti-cloud-roadmap-update-22-3-18/) - Ended - 
+## [Milestone #7](https://github.com/Activiti/Activiti/milestone/8) - [February/March/April 2018](salaboy.com/2018/03/22/activiti-activiti-cloud-roadmap-update-22-3-18/) - Ended - 
 - Digital Business Platform API Alignment (new module introduced) 
 - Process Modelling Services next iteration
   - Process Modelling Validation Endpoint for BPMN models
@@ -107,15 +107,18 @@ We also recommend you to check our GitBook for [Activiti & Activiti Cloud](https
 - Introduced a draft for our Performance Tests suite
 - Introduced Angular/ADF Demo UI Draft
 
-## [Beta1](https://github.com/Activiti/Activiti/milestone/9) - [April/May 2018](http://salaboy.com/2018/05/03/4280) - In Progress
+## [Beta1](https://github.com/Activiti/Activiti/milestone/9) - [May/June/July 2018](http://salaboy.com/2018/05/03/4280) - In Progress
 - Process Definition based security unification
 - Cloud Native BPMN Signal and Message Behaviours
-- New Process & Task Runtime Java APIs
+- New Process & Task Runtime Java APIs + 
 - Application Service
 - Refinements and consistency improvements
 - BluePrint repository split improvements to use query & audit
 - Notifications PoC with GraphQL integration at the gateway layer
 - Jenkins X (jenkinsx.io) support and alignment
+- HELM Charts for Infra & Applications
+- Spring Cloud Kubernetes upgrade and improvements
+- 
 
 
 ## [Beta2](https://github.com/Activiti/Activiti/milestone/10) - June 2018
