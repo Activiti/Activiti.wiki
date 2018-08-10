@@ -107,7 +107,7 @@ We also recommend you to check our GitBook for [Activiti & Activiti Cloud](https
 - Introduced a draft for our Performance Tests suite
 - Introduced Angular/ADF Demo UI Draft
 
-## [Beta1](https://github.com/Activiti/Activiti/milestone/9) - [May/June/July 2018](http://salaboy.com/2018/05/03/4280) - In Progress
+## [Beta1](https://github.com/Activiti/Activiti/milestone/9) - [Aug 2018](http://salaboy.com/2018/05/03/4280) - In Progress
 - Process Definition based security unification
 - Cloud Native BPMN Signal and Message Behaviours
 - New Process & Task Runtime Java APIs + 
@@ -121,19 +121,19 @@ We also recommend you to check our GitBook for [Activiti & Activiti Cloud](https
 - 
 
 
-## [Beta2](https://github.com/Activiti/Activiti/milestone/10) - June 2018
+## [Beta2](https://github.com/Activiti/Activiti/milestone/10) - Sept 2018
 - Istio.io Research and initial integration
 - Spring Community Articles
 - JHipster Microservices Infrastructure Integration
 - Kubernetes Service Brokers/Catalogs review
 - Keycloak upgrade -> https://github.com/keycloak/keycloak/pull/4976#issuecomment-375210355
 
-## Final - July 2018
+## Final - Nov 2018
 - BluePrint Trending Topics Campaigns User Interface and Dashboards
 - Security & SSO review (review Apache Shiro Wildcard Permissions)
 - JHipster integration review and articles
 
-## Next - After August 2018 / Activiti Cloud 2
+## Next - After Dec 2018 / Activiti Cloud 2
 - Decision Service initial draft implementation
 - Kubernetes Native Integrations
 - Forms integrations
