@@ -107,7 +107,7 @@ We also recommend you to check our GitBook for [Activiti & Activiti Cloud](https
 - Introduced a draft for our Performance Tests suite
 - Introduced Angular/ADF Demo UI Draft
 
-## [Beta1](https://github.com/Activiti/Activiti/milestone/9) - [Aug 2018](http://salaboy.com/2018/05/03/4280) - In Progress
+## [Beta1](https://github.com/Activiti/Activiti/milestone/9) - [Aug 2018](http://salaboy.com/2018/05/03/4280) - Done
 - Process Definition based security unification
 - Cloud Native BPMN Signal and Message Behaviours
 - New Process & Task Runtime Java APIs + 
@@ -121,7 +121,7 @@ We also recommend you to check our GitBook for [Activiti & Activiti Cloud](https
 - 
 
 
-## [Beta2](https://github.com/Activiti/Activiti/milestone/10) - Sept 2018
+## [Beta2](https://github.com/Activiti/Activiti/milestone/10) - Sept 2018 - In Progress
 - Istio.io Research and initial integration
 - Spring Community Articles
 - JHipster Microservices Infrastructure Integration
