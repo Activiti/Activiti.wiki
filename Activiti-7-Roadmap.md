@@ -3,6 +3,7 @@ For more information visit our [Original Roadmap](https://salaboy.com/2017/07/05
 We also recommend you to check our GitBook for [Activiti & Activiti Cloud](https://activiti.gitbooks.io/activiti-7-developers-guide/content/getting-started.html)
 
 [You can also check our overall project board here](https://github.com/Activiti/Activiti/projects/1)
+- [Update #9 (Aug 2018)](http://salaboy.com/2018/08/29/activiti-activiti-cloud-roadmap-update-29-08-18/)
 - [Update #8 (May 2018)](http://salaboy.com/2018/05/03/4280)
 - [Update #7 (March 2018)](salaboy.com/2018/03/22/activiti-activiti-cloud-roadmap-update-22-3-18/)
 - [Update #6 (January 2018)](https://salaboy.com/2018/02/05/activiti-activiti-cloud-roadmap-update-5-2-18/)
@@ -107,7 +108,7 @@ We also recommend you to check our GitBook for [Activiti & Activiti Cloud](https
 - Introduced a draft for our Performance Tests suite
 - Introduced Angular/ADF Demo UI Draft
 
-## [Beta1](https://github.com/Activiti/Activiti/milestone/9) - [Aug 2018](http://salaboy.com/2018/05/03/4280) - Done
+## [Beta1](https://github.com/Activiti/Activiti/milestone/9) - [Aug 2018](http://salaboy.com/2018/08/29/activiti-activiti-cloud-roadmap-update-29-08-18/) - Done
 - Process Definition based security unification
 - Cloud Native BPMN Signal and Message Behaviours
 - New Process & Task Runtime Java APIs + 
@@ -118,15 +119,22 @@ We also recommend you to check our GitBook for [Activiti & Activiti Cloud](https
 - Jenkins X (jenkinsx.io) support and alignment
 - HELM Charts for Infra & Applications
 - Spring Cloud Kubernetes upgrade and improvements
-- 
 
 
 ## [Beta2](https://github.com/Activiti/Activiti/milestone/10) - Sept 2018 - In Progress
-- Istio.io Research and initial integration
+- CI/CD using Jenkins X 
 - Spring Community Articles
+- BPMN timers & Spring Cloud Kubernetes Distributed Timers
+- Improved Modeling Services Backend
+- Connectors RFC
+- Application Structure RFC
+- Acceptance Tests Hardening
+
+## [RC1]() - Oct 2018
+- Application Service polishing
 - JHipster Microservices Infrastructure Integration
 - Kubernetes Service Brokers/Catalogs review
-- Keycloak upgrade -> https://github.com/keycloak/keycloak/pull/4976#issuecomment-375210355
+- Istio.io Research and initial integration
 
 ## Final - Nov 2018
 - BluePrint Trending Topics Campaigns User Interface and Dashboards
