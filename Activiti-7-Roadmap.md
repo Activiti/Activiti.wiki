@@ -121,7 +121,7 @@ We also recommend you to check our GitBook for [Activiti & Activiti Cloud](https
 - Spring Cloud Kubernetes upgrade and improvements
 
 
-## [Beta2](https://github.com/Activiti/Activiti/milestone/10) - Sept 2018 - In Progress
+## [Beta2](https://github.com/Activiti/Activiti/milestone/10) - Sept 2018 - Done
 - CI/CD using Jenkins X 
 - Spring Community Articles
 - BPMN timers & Spring Cloud Kubernetes Distributed Timers
@@ -130,18 +130,27 @@ We also recommend you to check our GitBook for [Activiti & Activiti Cloud](https
 - Application Structure RFC
 - Acceptance Tests Hardening
 
-## [RC1]() - Oct 2018
+## [Beta3]() - Nov 2018 - Ended - 
 - Application Service polishing
+
+
+## [Beta4]() - Dec 2018 - Ended - 
 - JHipster Microservices Infrastructure Integration
 - Kubernetes Service Brokers/Catalogs review
 - Istio.io Research and initial integration
 
-## Final - Nov 2018
+## [Beta5]() - Dec 2018 - 
+
+## RC1 () - Jan 2019
+
+## RC2 () - Feb 2019
+
+## Activiti Cloud 1.x Final - March/April 2018
 - BluePrint Trending Topics Campaigns User Interface and Dashboards
 - Security & SSO review (review Apache Shiro Wildcard Permissions)
 - JHipster integration review and articles
 
-## Next - After Dec 2018 / Activiti Cloud 2
+## Next - After March/April 2019 / Activiti Cloud 2
 - Decision Service initial draft implementation
 - Kubernetes Native Integrations
 - Forms integrations
