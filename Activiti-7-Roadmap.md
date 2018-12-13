@@ -145,7 +145,7 @@ We also recommend you to check our GitBook for [Activiti & Activiti Cloud](https
 
 ## RC2 () - Feb 2019
 
-## Activiti Cloud 1.x Final - March/April 2018
+## Activiti Cloud 1.x Final - March/April 2019
 - BluePrint Trending Topics Campaigns User Interface and Dashboards
 - Security & SSO review (review Apache Shiro Wildcard Permissions)
 - JHipster integration review and articles
