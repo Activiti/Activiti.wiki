@@ -2,6 +2,8 @@ Get in touch if you want to participate and define the future of the Activiti pr
 For more information visit our [Original Roadmap](https://salaboy.com/2017/07/05/activiti-7-kick-off-roadmap/) and the following updates. We are currently working on what is described in this page. 
 We also recommend you to check our GitBook for [Activiti & Activiti Cloud](https://activiti.gitbooks.io/activiti-7-developers-guide/content/getting-started.html)
 
+Check out the [Activiti Cloud Milestones](https://github.com/activiti/activiti/milestones)
+
 # Activiti Cloud 7.1.x Release Train - Milestones Planning  (March 2019)
 - JHipster Microservices Infrastructure Integration
   - Databindings (Data Objects)
@@ -20,7 +22,6 @@ We also recommend you to check our GitBook for [Activiti & Activiti Cloud](https
 - Collaboration Services
 - BluePrint for HealthCare, Finance, Games
 - AI bindings and abstractions
-
 
 # 7.0.x Release Train
 
@@ -164,7 +165,6 @@ We also recommend you to check our GitBook for [Activiti & Activiti Cloud](https
 ## [RC1](https://github.com/Activiti/Activiti/milestone/11?closed=1) - [Jan 2019](https://salaboy.com/2019/01/30/activiti-cloud-rc1-released/) - Ended
 
 ## [Activiti Cloud 7.0.x GA]() - [Feb 2019]()
-
 
 
 
