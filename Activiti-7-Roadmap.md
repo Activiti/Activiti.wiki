@@ -4,7 +4,11 @@ We also recommend you to check our GitBook for [Activiti & Activiti Cloud](https
 
 # Activiti Cloud 7.1.x Release Train - Milestones Planning  (March 2019)
 - JHipster Microservices Infrastructure Integration
+  - Databindings (Data Objects)
+  - JHispter use cases for UI and Backend Services deployment to K8s
+  - UUA support 
 - Kubernetes Native Integrations - Applications Operator
+  - Spring Cloud Kubernetes Extensions
 - Acceptance Tests Steps Library
 - Independent Task Runtime
 - BluePrint Trending Topics Campaigns User Interface and Dashboards
