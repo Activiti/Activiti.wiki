@@ -12,6 +12,7 @@ Check out the [Activiti Cloud Milestones](https://github.com/activiti/activiti/m
 - Kubernetes Native Integrations - Applications Operator
   - Spring Cloud Kubernetes Extensions
 - Acceptance Tests Steps Library
+- Standalone Process Modeler
 - Independent Task Runtime
 - BluePrint Trending Topics Campaigns User Interface and Dashboards
 - Istio.io Research and initial integration
