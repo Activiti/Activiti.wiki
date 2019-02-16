@@ -2,7 +2,7 @@ Get in touch if you want to participate and define the future of the Activiti pr
 For more information visit our [Original Roadmap](https://salaboy.com/2017/07/05/activiti-7-kick-off-roadmap/) and the following updates. We are currently working on what is described in this page. 
 We also recommend you to check our GitBook for [Activiti & Activiti Cloud](https://activiti.gitbooks.io/activiti-7-developers-guide/content/getting-started.html)
 
-# Activiti Cloud 7.1.x Release Train - March 2019 - Milestones Planning 
+# Activiti Cloud 7.1.x Release Train - Milestones Planning  (March 2019)
 - JHipster Microservices Infrastructure Integration
 - Kubernetes Native Integrations - Applications Operator
 - Acceptance Tests Steps Library
@@ -12,10 +12,19 @@ We also recommend you to check our GitBook for [Activiti & Activiti Cloud](https
 - KNative Bindings with Spring Cloud Functions
 - Decision Service initial draft implementation
 
+## Next -  2020 / Activiti Cloud 8.x
+- Collaboration Services
+- BluePrint for HealthCare, Finance, Games
+- AI bindings and abstractions
+
 
 # 7.0.x Release Train
 
 [You can also check our overall project board here](https://github.com/Activiti/Activiti/projects/1)
+- [Update #13 (Jan 2019)](https://salaboy.com/2019/01/30/activiti-cloud-rc1-released/)
+- [Update #12 (Dec 2018)](https://salaboy.com/2019/01/07/activiti-core-activiti-cloud-beta5-released/)
+- [Update #11 (Dec 2018)](https://salaboy.com/2018/12/12/activiti-core-activiti-cloud-beta4-released/)
+- [Update #10 (Nov 2018)](https://salaboy.com/2018/11/13/activiti-core-activiti-cloud-beta3-are-out/)
 - [Update #9 (Aug 2018)](http://salaboy.com/2018/08/29/activiti-activiti-cloud-roadmap-update-29-08-18/)
 - [Update #8 (May 2018)](http://salaboy.com/2018/05/03/4280)
 - [Update #7 (March 2018)](salaboy.com/2018/03/22/activiti-activiti-cloud-roadmap-update-22-3-18/)
@@ -155,7 +164,3 @@ We also recommend you to check our GitBook for [Activiti & Activiti Cloud](https
 
 
 
-
-## Next -  2020 / Activiti Cloud 
-- Collaboration Services
-- BluePrint for HealthCare, Finance, Games
