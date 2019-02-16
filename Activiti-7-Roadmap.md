@@ -2,6 +2,19 @@ Get in touch if you want to participate and define the future of the Activiti pr
 For more information visit our [Original Roadmap](https://salaboy.com/2017/07/05/activiti-7-kick-off-roadmap/) and the following updates. We are currently working on what is described in this page. 
 We also recommend you to check our GitBook for [Activiti & Activiti Cloud](https://activiti.gitbooks.io/activiti-7-developers-guide/content/getting-started.html)
 
+# Activiti Cloud 7.1.x Release Train - March 2019 - Milestones Planning 
+- JHipster Microservices Infrastructure Integration
+- Kubernetes Native Integrations - Applications Operator
+- Acceptance Tests Steps Library
+- Independent Task Runtime
+- BluePrint Trending Topics Campaigns User Interface and Dashboards
+- Istio.io Research and initial integration
+- KNative Bindings with Spring Cloud Functions
+- Decision Service initial draft implementation
+
+
+# 7.0.x Release Train
+
 [You can also check our overall project board here](https://github.com/Activiti/Activiti/projects/1)
 - [Update #9 (Aug 2018)](http://salaboy.com/2018/08/29/activiti-activiti-cloud-roadmap-update-29-08-18/)
 - [Update #8 (May 2018)](http://salaboy.com/2018/05/03/4280)
@@ -120,7 +133,6 @@ We also recommend you to check our GitBook for [Activiti & Activiti Cloud](https
 - HELM Charts for Infra & Applications
 - Spring Cloud Kubernetes upgrade and improvements
 
-
 ## [Beta2](https://github.com/Activiti/Activiti/milestone/10) - [Sept 2018]() - Done
 - CI/CD using Jenkins X 
 - Spring Community Articles
@@ -131,10 +143,8 @@ We also recommend you to check our GitBook for [Activiti & Activiti Cloud](https
 - Acceptance Tests Hardening
 
 ## [Beta3](https://github.com/Activiti/Activiti/milestone/15?closed=1) - [Nov 2018](https://salaboy.com/2018/11/13/activiti-core-activiti-cloud-beta3-are-out/) - Ended - 
-- Application Service polishing
 
 ## [Beta4](https://github.com/Activiti/Activiti/milestone/16?closed=1) - [Dec 2018](https://salaboy.com/2018/12/12/activiti-core-activiti-cloud-beta4-released/) - Ended - 
-
 
 ## [Beta5](https://github.com/Activiti/Activiti/milestone/17?closed=1) - [Dec 2018](https://salaboy.com/2019/01/07/activiti-core-activiti-cloud-beta5-released/) - Ended
 
@@ -144,15 +154,8 @@ We also recommend you to check our GitBook for [Activiti & Activiti Cloud](https
 
 
 
-## Activiti Cloud 7.1.x Release Train - March 2019
-- BluePrint Trending Topics Campaigns User Interface and Dashboards
-- JHipster Microservices Infrastructure Integration
-- Istio.io Research and initial integration
-- KNative Bindings with Spring Cloud Functions
-- Decision Service initial draft implementation
-- Kubernetes Native Integrations - Applications Operator
-- Independent Task Runtime
-- Collaboration Services
+
 
 ## Next -  2020 / Activiti Cloud 
+- Collaboration Services
 - BluePrint for HealthCare, Finance, Games
