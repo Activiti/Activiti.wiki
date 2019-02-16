@@ -121,7 +121,7 @@ We also recommend you to check our GitBook for [Activiti & Activiti Cloud](https
 - Spring Cloud Kubernetes upgrade and improvements
 
 
-## [Beta2](https://github.com/Activiti/Activiti/milestone/10) - Sept 2018 - Done
+## [Beta2](https://github.com/Activiti/Activiti/milestone/10) - [Sept 2018]() - Done
 - CI/CD using Jenkins X 
 - Spring Community Articles
 - BPMN timers & Spring Cloud Kubernetes Distributed Timers
@@ -130,31 +130,29 @@ We also recommend you to check our GitBook for [Activiti & Activiti Cloud](https
 - Application Structure RFC
 - Acceptance Tests Hardening
 
-## [Beta3]() - Nov 2018 - Ended - 
+## [Beta3](https://github.com/Activiti/Activiti/milestone/15?closed=1) - [Nov 2018](https://salaboy.com/2018/11/13/activiti-core-activiti-cloud-beta3-are-out/) - Ended - 
 - Application Service polishing
 
+## [Beta4](https://github.com/Activiti/Activiti/milestone/16?closed=1) - [Dec 2018](https://salaboy.com/2018/12/12/activiti-core-activiti-cloud-beta4-released/) - Ended - 
 
-## [Beta4]() - Dec 2018 - Ended - 
-- JHipster Microservices Infrastructure Integration
-- Kubernetes Service Brokers/Catalogs review
-- Istio.io Research and initial integration
 
-## [Beta5]() - Dec 2018 - 
+## [Beta5](https://github.com/Activiti/Activiti/milestone/17?closed=1) - [Dec 2018](https://salaboy.com/2019/01/07/activiti-core-activiti-cloud-beta5-released/) - Ended
 
-## RC1 () - Jan 2019
+## [RC1](https://github.com/Activiti/Activiti/milestone/11?closed=1) - [Jan 2019](https://salaboy.com/2019/01/30/activiti-cloud-rc1-released/) - Ended
 
-## RC2 () - Feb 2019
+## [Activiti Cloud 7.0.x GA]() - [Feb 2019]()
 
-## Activiti Cloud 1.x Final - March/April 2019
+
+
+## Activiti Cloud 7.1.x Release Train - March 2019
 - BluePrint Trending Topics Campaigns User Interface and Dashboards
-- Security & SSO review (review Apache Shiro Wildcard Permissions)
-- JHipster integration review and articles
-
-## Next - After March/April 2019 / Activiti Cloud 2
+- JHipster Microservices Infrastructure Integration
+- Istio.io Research and initial integration
+- KNative Bindings with Spring Cloud Functions
 - Decision Service initial draft implementation
-- Kubernetes Native Integrations
-- Forms integrations
-- Independent Task Service
+- Kubernetes Native Integrations - Applications Operator
+- Independent Task Runtime
 - Collaboration Services
-- AI integration at platform level based on different cloud providers
+
+## Next -  2020 / Activiti Cloud 
 - BluePrint for HealthCare, Finance, Games
