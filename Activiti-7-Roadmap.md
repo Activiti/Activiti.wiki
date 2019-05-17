@@ -5,8 +5,8 @@ We also recommend you to check our GitBook for [Activiti & Activiti Cloud](https
 Check out the [Activiti Cloud Milestones](https://github.com/activiti/activiti/milestones)
 
 # Activiti Cloud 7.1.x Release Train - Milestones Planning  (March 2019)
+Some main big topics/themes: 
 - JHipster Microservices Infrastructure Integration
-  - Databindings (Data Objects)
   - JHispter use cases for UI and Backend Services deployment to K8s
   - UUA support 
 - Kubernetes Native Integrations - Applications Operator
@@ -18,6 +18,75 @@ Check out the [Activiti Cloud Milestones](https://github.com/activiti/activiti/m
 - Istio.io Research and initial integration
 - KNative Bindings with Spring Cloud Functions
 - Decision Service initial draft implementation
+
+By milestones as is organised in GitHub issues (subject to change as we make progress): 
+- [7.1.0.M1](https://github.com/Activiti/Activiti/milestone/12) - Released
+- [7.1.0.M2](https://github.com/Activiti/Activiti/milestone/19) 
+  - [Core] Testing Step Library for making sure that our test scenarios can grow
+    - Streamline scenario testing
+    - Core Steps
+      - Start Event, Sequence Flow, Service Task (IntegrationRequest), User Task ()
+      - Operations 
+  - [Infrastructure] Remove duplication from internal and external HELM Charts
+  - [Infrastructure] Rename of the services
+  - [BPMN] SubProcess embedded support
+    - Test/Conformance
+    - Add Modeling Elements
+  - [BPMN] Signals (Signals second phase) / acceptance tests depending on the testing step lib
+  - [DevOps] Improve release process, remove pain points in Bamboo
+  - [DevOps] Add Modeling with e2e to community Pipelines, improve release process
+- [7.1.0.M3](https://github.com/Activiti/Activiti/milestone/21)
+  - [Core] Versioning work for deployments 1st Iteration (Release & Deployment Activiti Cloud Concept) 
+  - [Core] Application Service/Operator upgrade to use CRDs and routing
+    - Add to HELM charts  and examples
+  - [BPMN] Inclusive Gateway
+    - Test/Conformance
+    - Add Modeling Elements
+  - [BPMN] Error/Terminate/End Events
+    - Test/Conformance
+    - Add Modeling Elements
+  - [Infrastructure] Swagger aggregation at Gateway/Application Operator level
+  - [Infrastructure] Use Version Streams
+  - [Infrastructure] Tracing/Monitoring helm charts with Zipkin and open tracing
+  - [Applications/User Interface] ADF demos in community repos
+  - [Applications/User Interface] Add Variable Mappings Screens to Community
+- [7.1.0.Beta1](https://github.com/Activiti/Activiti/milestone/23)
+  - [BPMN / Core] Exception Handlers, mechanism for connectors and business exceptions
+    - New Service here, add to HELM Charts and Examples + Acc Tests
+  - [BPMN/ Core] Business Rule Task / Decision Runtime
+    - Test/Conformance
+    - Add Modeling Elements
+    - Editors??
+  - [Applications / User Interfaces] Modeling services improvements for persistence and pipelines
+  - [Infrastructure] Database Scripts/Flyway solution 1st phase
+    - Database Schema per Service (Runtime Bundle per Schema)
+- [7.1.0.Beta2](https://github.com/Activiti/Activiti/milestone/24)
+  - [Core] Notification Service review and second phase
+  - [BPMN / Core] Timers initial iteration
+    - Test/Conformance
+    - Add Modeling Elements
+  - [API] Data migration / clean up / admin endpoints ??
+  - [BPMN] User Task Idenpendent Runtime (1st phase) ??
+  - [Infrastructure] Istio deployments and policies ??
+  - [Infrastructure] Database Scripts/Flyway solution 2nd phase
+    - Database Schema per Service (Runtime Bundle per Schema)
+- [7.1.0.RC1](https://github.com/Activiti/Activiti/milestone/25)
+  - [BPMN Timers / Core] second iteration
+  - [BPMN / Core ] Messages initial iteration
+  - [Examples & Docs] add examples with new BPMN Constructs
+    - Reduce the amount of steps required to build an application
+    - Improve usability
+- [7.1.0.RC2](https://github.com/Activiti/Activiti/milestone/26)
+  - Hardening, no new features
+  - [Examples & Docs] add examples with new BPMN Constructs
+    - Reduce the amount of steps required to build an application
+    - Improve usability
+- [7.1.0.GA](https://github.com/Activiti/Activiti/milestone/27)
+  - Hardening, no new features
+  - [Examples & Docs] add examples with new BPMN Constructs
+    - Reduce the amount of steps required to build an application
+    - Improve usability
+
 
 ## Next -  2020 / Activiti Cloud 8.x
 - Collaboration Services
@@ -166,6 +235,5 @@ Check out the [Activiti Cloud Milestones](https://github.com/activiti/activiti/m
 ## [RC1](https://github.com/Activiti/Activiti/milestone/11?closed=1) - [Jan 2019](https://salaboy.com/2019/01/30/activiti-cloud-rc1-released/) - Ended
 
 ## [Activiti Cloud 7.0.x GA]() - [Feb 2019]()
-
 
 
