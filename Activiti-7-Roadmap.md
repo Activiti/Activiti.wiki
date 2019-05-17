@@ -4,22 +4,11 @@ We also recommend you to check our GitBook for [Activiti & Activiti Cloud](https
 
 Check out the [Activiti Cloud Milestones](https://github.com/activiti/activiti/milestones)
 
-# Activiti Cloud 7.1.x Release Train - Milestones Planning  (March 2019)
-Some main big topics/themes: 
-- JHipster Microservices Infrastructure Integration
-  - JHispter use cases for UI and Backend Services deployment to K8s
-  - UUA support 
-- Kubernetes Native Integrations - Applications Operator
-  - Spring Cloud Kubernetes Extensions
-- Acceptance Tests Steps Library
-- Standalone Process Modeler
-- Independent Task Runtime
-- BluePrint Trending Topics Campaigns User Interface and Dashboards
-- Istio.io Research and initial integration
-- KNative Bindings with Spring Cloud Functions
-- Decision Service initial draft implementation
+# Activiti Cloud 7.1.x Release Train (Updated May '19)
 
-By milestones as is organised in GitHub issues (subject to change as we make progress): 
+For 7.1.0 we are focused on adding more support for BPMN elements and maturing each component to provide more features. We want to make sure that people creating applications with Activiti Cloud can test these applications in distributed environments in an intuitive way, as well as troubleshoot when things go wrong. For this reason we are putting a lot of effort in CI/CD integrations and we keep delivering fixed versions every time that a change happens in our services.
+
+Here are the main milestones as is organised in GitHub issues (subject to change as we make progress): 
 - [7.1.0.M1](https://github.com/Activiti/Activiti/milestone/12) - Released
   - HELM Chart improvements and hardening
   - Updated Getting Started Guides and Quickstarts for Jenkins X
@@ -250,4 +239,3 @@ By milestones as is organised in GitHub issues (subject to change as we make pro
 ## [RC1](https://github.com/Activiti/Activiti/milestone/11?closed=1) - [Jan 2019](https://salaboy.com/2019/01/30/activiti-cloud-rc1-released/) - Ended
 
 ## [Activiti Cloud 7.0.x GA]() - [Feb 2019]()
-
