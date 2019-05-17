@@ -21,6 +21,21 @@ Some main big topics/themes:
 
 By milestones as is organised in GitHub issues (subject to change as we make progress): 
 - [7.1.0.M1](https://github.com/Activiti/Activiti/milestone/12) - Released
+  - HELM Chart improvements and hardening
+  - Updated Getting Started Guides and Quickstarts for Jenkins X
+  - Swagger File generation per starter at compilation time \(validated service clients\)
+  - Modeling App:
+    - Improved Import/Export from Modeling app
+    - Improved model validations
+  - BPMN Process Models are now available from Query Service
+  - Improved Process Extensions mechanism
+  - Process Instance Id is now linked with Task information in Query Service
+  - Cloud Native BPMN Signal Events Support 
+    - Intermediate Catch/Throw
+      - Start Event
+      - Boundary Event
+  - Support for Query and Audit event handlers
+  - Improved REST Error Handlers for all services, now handled at service-common level
 - [7.1.0.M2](https://github.com/Activiti/Activiti/milestone/19) 
   - [Core] Testing Step Library for making sure that our test scenarios can grow
     - Streamline scenario testing
@@ -235,5 +250,4 @@ By milestones as is organised in GitHub issues (subject to change as we make pro
 ## [RC1](https://github.com/Activiti/Activiti/milestone/11?closed=1) - [Jan 2019](https://salaboy.com/2019/01/30/activiti-cloud-rc1-released/) - Ended
 
 ## [Activiti Cloud 7.0.x GA]() - [Feb 2019]()
-
 
