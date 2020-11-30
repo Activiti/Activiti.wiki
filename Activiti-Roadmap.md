@@ -1,5 +1,4 @@
-# THIS PAGE IS OBSOLETE - for up to date information, please refer to [Activiti Milestones](https://github.com/activiti/activiti/milestones) and [Activiti Developers Guide](https://activiti.gitbooks.io/activiti-7-developers-guide/content/getting-started.html)
-
+# THIS PAGE IS OBSOLETE - for up to date information, please refer to [Activiti Milestones](https://github.com/activiti/activiti/milestones) and [Activiti Developers Guide](https://activiti.gitbooks.io/activiti-7-developers-guide/content/getting-started.html) and [Alfresco Nexus](https://artifacts.alfresco.com/nexus/) for milestone artifacts
 
 Get in touch if you want to participate and define the future of the Activiti project. 
 For more information visit our [Original Roadmap](https://salaboy.com/2017/07/05/activiti-7-kick-off-roadmap/) and the following updates. We are currently working on what is described in this page. 
