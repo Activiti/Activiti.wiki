@@ -1,3 +1,8 @@
+DEPRECATED
+
+**2018**
+* [Activiti 7 Deep Dive Series - Using the Core Libraries](https://hub.alfresco.com/t5/alfresco-process-services/activiti-7-deep-dive-series-using-the-core-libraries/ba-p/288484) at Alfresco Hub
+
 **2017**
 * [Introduction to Activiti with Spring](http://www.baeldung.com/spring-activiti) at Baeldung
 * [Activiti Kickstart App and Activiti Rest App](http://www.baeldung.com/activiti-kickstart-and-rest-apps) at Baeldung
